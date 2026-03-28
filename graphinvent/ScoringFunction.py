@@ -9,7 +9,7 @@ from rdkit import DataStructs
 from rdkit.Chem import QED, AllChem
 import numpy as np
 import sklearn
-from sklearn import svm
+from sklearn.svm import SVC
 
 class ScoringFunction:
     """
@@ -160,7 +160,7 @@ class ScoringFunction:
         return contributions_to_score
 
     def compute_activity(self, mols : list,
-                         activity_model : sklearn.svm.classes.SVC) -> list:
+                         activity_model : SVC) -> list:
         """
         Note: this function may have to be tuned/replicated depending on how
         the activity model is saved.
