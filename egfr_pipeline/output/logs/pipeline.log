@@ -1,0 +1,110 @@
+2026-04-17 22:22:35,782 [PIPELINE] ============================================================
+2026-04-17 22:22:35,782 [PIPELINE]   PHASE 1 — Validity & Drug-likeness Filtering
+2026-04-17 22:22:35,783 [PIPELINE] ============================================================
+2026-04-17 22:22:39,175 [PIPELINE] Phase 1 FAILED: No module named 'rdkit'
+2026-04-17 22:23:47,208 [PIPELINE] ============================================================
+2026-04-17 22:23:47,208 [PIPELINE]   PHASE 1 — Validity & Drug-likeness Filtering
+2026-04-17 22:23:47,209 [PIPELINE] ============================================================
+2026-04-17 22:23:51,791 [PIPELINE] Loading molecules from: input/generated_molecules.smi
+2026-04-17 22:23:51,793 [PIPELINE] Total input molecules: 30
+2026-04-17 22:23:51,948 [PIPELINE] ==================================================
+2026-04-17 22:23:51,948 [PIPELINE]   Total input      : 30
+2026-04-17 22:23:51,948 [PIPELINE]   Invalid SMILES   : 1
+2026-04-17 22:23:51,948 [PIPELINE]   Duplicates       : 0
+2026-04-17 22:23:51,949 [PIPELINE]   Ro5 failed       : 0
+2026-04-17 22:23:51,949 [PIPELINE]   Veber failed     : 0
+2026-04-17 22:23:51,949 [PIPELINE]   PAINS flagged    : 2
+2026-04-17 22:23:51,978 [PIPELINE]   Output saved to  : output/phase1_filtered/
+2026-04-17 22:23:51,978 [PIPELINE] ==================================================
+2026-04-17 22:23:51,980 [PIPELINE] ============================================================
+2026-04-17 22:23:51,980 [PIPELINE]   PHASE 2 — ADMET Property Prediction
+2026-04-17 22:23:51,980 [PIPELINE] ============================================================
+2026-04-17 22:23:52,554 [PIPELINE] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-17 22:23:52,565 [PIPELINE] Molecules to evaluate: 27
+2026-04-17 22:23:52,604 [PIPELINE] ==================================================
+2026-04-17 22:23:52,604 [PIPELINE]   Evaluated        : 27
+2026-04-17 22:23:52,604 [PIPELINE]   hERG flagged     : 25
+2026-04-17 22:23:52,605 [PIPELINE]   AMES flagged     : 0
+2026-04-17 22:23:52,605 [PIPELINE]   Hepatotox High   : 26
+2026-04-17 22:23:52,605 [PIPELINE]   Low oral bioavail: 0
+2026-04-17 22:23:52,606 [PIPELINE] ==================================================
+2026-04-17 22:23:52,607 [PIPELINE] ============================================================
+2026-04-17 22:23:52,608 [PIPELINE]   PHASE 3 — Molecular Docking (EGFR / AutoDock Vina)
+2026-04-17 22:23:52,608 [PIPELINE] ============================================================
+2026-04-17 22:23:52,737 [PIPELINE] Phase 3 FAILED: 'type' object is not subscriptable
+2026-04-17 22:23:52,737 [PIPELINE] Continuing to Phase 4 with available docking data...
+2026-04-17 22:23:52,737 [PIPELINE] ============================================================
+2026-04-17 22:23:52,737 [PIPELINE]   PHASE 4 — Post-Docking Analysis & Final Shortlist
+2026-04-17 22:23:52,738 [PIPELINE] ============================================================
+2026-04-17 22:23:52,762 [PIPELINE] Docking hits loaded  : 14
+2026-04-17 22:23:52,763 [PIPELINE] ADMET records loaded : 27
+2026-04-17 22:23:52,768 [PIPELINE] Merged records       : 14
+2026-04-17 22:23:52,768 [PIPELINE] Computing structural features and similarities...
+2026-04-17 22:23:52,794 [PIPELINE] Computing composite scores...
+2026-04-17 22:23:52,800 [PIPELINE] =======================================================
+2026-04-17 22:23:52,800 [PIPELINE]   Total analyzed       : 14
+2026-04-17 22:23:52,800 [PIPELINE]   Unique scaffolds     : 4
+2026-04-17 22:23:52,800 [PIPELINE]   Covalent warheads    : 0
+2026-04-17 22:23:52,800 [PIPELINE]   Best composite score : 36.2
+2026-04-17 22:23:52,802 [PIPELINE]   Top 5: mol_026, mol_020, mol_016, mol_019, mol_027
+2026-04-17 22:23:52,802 [PIPELINE] =======================================================
+2026-04-17 22:23:52,804 [PIPELINE] ============================================================
+2026-04-17 22:23:52,804 [PIPELINE]   PIPELINE COMPLETE
+2026-04-17 22:23:52,804 [PIPELINE] ============================================================
+2026-04-17 22:23:52,813 [PIPELINE] 
+  Output files:
+2026-04-17 22:23:52,813 [PIPELINE]     output/phase1_filtered/passed_phase1.csv
+2026-04-17 22:23:52,813 [PIPELINE]     output/phase2_admet/all_admet_results.csv
+2026-04-17 22:23:52,813 [PIPELINE]     output/phase3_docking/docking_hits.csv
+2026-04-17 22:23:52,814 [PIPELINE]     output/phase4_analysis/full_analysis.csv
+2026-04-17 22:51:44,616 [PIPELINE] ============================================================
+2026-04-17 22:51:44,616 [PIPELINE]   PHASE 1 — Validity & Drug-likeness Filtering
+2026-04-17 22:51:44,616 [PIPELINE] ============================================================
+2026-04-17 22:51:45,157 [PIPELINE] Loading molecules from: input/molecules.smi
+2026-04-17 22:51:45,157 [PIPELINE] Phase 1 FAILED: [Errno 2] No such file or directory: 'input/molecules.smi'
+2026-04-17 22:52:09,451 [PIPELINE] ============================================================
+2026-04-17 22:52:09,451 [PIPELINE]   PHASE 1 — Validity & Drug-likeness Filtering
+2026-04-17 22:52:09,451 [PIPELINE] ============================================================
+2026-04-17 22:52:09,955 [PIPELINE] Loading molecules from: input/generated_molecules.smi
+2026-04-17 22:52:09,982 [PIPELINE] Total input molecules: 1001
+2026-04-17 22:52:11,139 [PIPELINE] ==================================================
+2026-04-17 22:52:11,139 [PIPELINE]   Total input      : 1001
+2026-04-17 22:52:11,139 [PIPELINE]   Invalid SMILES   : 9
+2026-04-17 22:52:11,139 [PIPELINE]   Duplicates       : 258
+2026-04-17 22:52:11,140 [PIPELINE]   Ro5 failed       : 0
+2026-04-17 22:52:11,140 [PIPELINE]   Veber failed     : 0
+2026-04-17 22:52:11,140 [PIPELINE]   PAINS flagged    : 12
+2026-04-17 22:52:11,142 [PIPELINE]   Output saved to  : output/phase1_filtered/
+2026-04-17 22:52:11,142 [PIPELINE] ==================================================
+2026-04-17 22:52:11,144 [PIPELINE] ============================================================
+2026-04-17 22:52:11,144 [PIPELINE]   PHASE 2 — ADMET Property Prediction
+2026-04-17 22:52:11,144 [PIPELINE] ============================================================
+2026-04-17 22:52:11,176 [PIPELINE] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-17 22:52:11,197 [PIPELINE] Molecules to evaluate: 722
+2026-04-17 22:52:11,696 [PIPELINE] ==================================================
+2026-04-17 22:52:11,696 [PIPELINE]   Evaluated        : 722
+2026-04-17 22:52:11,696 [PIPELINE]   hERG flagged     : 0
+2026-04-17 22:52:11,696 [PIPELINE]   AMES flagged     : 165
+2026-04-17 22:52:11,696 [PIPELINE]   Hepatotox High   : 0
+2026-04-17 22:52:11,697 [PIPELINE]   Low oral bioavail: 0
+2026-04-17 22:52:11,698 [PIPELINE] ==================================================
+2026-04-17 22:52:11,699 [PIPELINE] ============================================================
+2026-04-17 22:52:11,699 [PIPELINE]   PHASE 3 — Molecular Docking (EGFR / AutoDock Vina)
+2026-04-17 22:52:11,699 [PIPELINE] ============================================================
+2026-04-17 22:52:11,725 [PIPELINE] Phase 3 FAILED: 'type' object is not subscriptable
+2026-04-17 22:52:11,725 [PIPELINE] Continuing to Phase 4 with available docking data...
+2026-04-17 22:52:11,725 [PIPELINE] ============================================================
+2026-04-17 22:52:11,725 [PIPELINE]   PHASE 4 — Post-Docking Analysis & Final Shortlist
+2026-04-17 22:52:11,725 [PIPELINE] ============================================================
+2026-04-17 22:52:11,752 [PIPELINE] Docking hits loaded  : 14
+2026-04-17 22:52:11,752 [PIPELINE] ADMET records loaded : 722
+2026-04-17 22:52:11,753 [PIPELINE] Phase 4 FAILED: You are trying to merge on object and int64 columns. If you wish to proceed you should use pd.concat
+2026-04-17 22:52:11,753 [PIPELINE] ============================================================
+2026-04-17 22:52:11,754 [PIPELINE]   PIPELINE COMPLETE
+2026-04-17 22:52:11,754 [PIPELINE] ============================================================
+2026-04-17 22:52:11,760 [PIPELINE] 
+  Output files:
+2026-04-17 22:52:11,760 [PIPELINE]     output/phase1_filtered/passed_phase1.csv
+2026-04-17 22:52:11,760 [PIPELINE]     output/phase2_admet/all_admet_results.csv
+2026-04-17 22:52:11,760 [PIPELINE]     output/phase3_docking/docking_hits.csv
+2026-04-17 22:52:11,761 [PIPELINE]     output/phase4_analysis/full_analysis.csv

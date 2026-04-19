@@ -16,6 +16,8 @@ import util
 from parameters.constants import constants
 from Workflow import Workflow
 
+import shutil
+
 # suppress minor warnings
 util.suppress_warnings()
 
@@ -70,6 +72,11 @@ def main():
 
     else:
         raise NotImplementedError("Not a valid `job_type`.")
+
+    src = r"D:\Projects or Scripts\Minor Project\BTP2CSE010\output\generation\epoch_2.smi"
+    dst = r"D:\Projects or Scripts\Minor Project\BTP2CSE010\egfr_pipeline\input\generated_molecules.smi"
+
+    shutil.copy2(src, dst)
 
 
 if __name__ == "__main__":

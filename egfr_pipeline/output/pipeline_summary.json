@@ -1,0 +1,38 @@
+{
+  "input": "input/generated_molecules.smi",
+  "timestamp": "2026-04-17T22:52:09.450580",
+  "phases": {
+    "phase1": {
+      "total_input": 1001,
+      "invalid_smiles": 9,
+      "duplicates_removed": 258,
+      "ro5_failed": 0,
+      "veber_failed": 0,
+      "pains_flagged": 12,
+      "passed": 722,
+      "pass_rate_pct": 72.1,
+      "time_sec": 1.7,
+      "status": "ok"
+    },
+    "phase2": {
+      "total_evaluated": 722,
+      "admet_passed": 205,
+      "herg_flagged": 0,
+      "ames_flagged": 165,
+      "hepatotox_high": 0,
+      "low_caco2": 481,
+      "low_oral_bio": 0,
+      "time_sec": 0.6,
+      "status": "ok"
+    },
+    "phase3": {
+      "status": "failed",
+      "error": "'type' object is not subscriptable"
+    },
+    "phase4": {
+      "status": "failed",
+      "error": "You are trying to merge on object and int64 columns. If you wish to proceed you should use pd.concat"
+    }
+  },
+  "total_time_sec": 2.3
+}

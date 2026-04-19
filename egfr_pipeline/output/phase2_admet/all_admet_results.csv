@@ -1,0 +1,723 @@
+name,smiles,caco2_logpapp,caco2_level,oral_bioavailability_pct,oral_bioavailability_pass,bbb_penetration,cns_mpo_score,ppb_pct,ppb_flag,cyp3a4_inhibition,cyp2d6_inhibition,cyp2c9_inhibition,cyp_concern,herg_risk,herg_score,herg_flag,ames_risk,ames_alerts,ames_flag,hepatotoxicity_risk,dili_score,admet_pass,admet_flags_failed,admet_warnings
+0,[Xe],-5.89,Medium,76.0,True,Yes,3.5,62.6,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+1,CC1CCCCC2CCC3OC3C12,-4.73,High,85.5,True,Yes,4.0,95.0,High (>90%),Low,Low,Medium,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+2,CC1NC(=O)N2C1C21C=NN=CN1,-7.82,Low,66.5,True,Yes,2.0,65.8,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Medium,2,False,2,0
+3,CC1CC(C)N2CC3COC(=C12)O3,-5.71,Medium,85.5,True,Yes,4.0,82.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+5,C=C1C2CC3C(N)C2NC2OC1C23,-7.13,Low,76.0,True,Yes,2.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+6,CC(=O)C1(C)NC2CC(C=O)CC21,-6.62,Low,85.5,True,Yes,3.5,73.6,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+7,CC1CC(NO)C2(CC=COO2)C1,-6.43,Low,85.5,True,Yes,3.0,80.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+8,CC1OC2=NC3=C(OCCC3)C1N2,-6.46,Low,85.5,True,Yes,3.5,78.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+9,CCCC(C1CC1CN)N(O)C=O,-7.06,Low,85.5,True,Yes,2.0,71.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Medium,2,False,1,0
+11,CC1CCC2CCC2C2COC1C2,-4.76,High,85.5,True,Yes,4.0,94.0,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+13,C=C1CC2CCCN(C)C1C1NC21,-6.06,Low,85.5,True,Yes,3.5,80.0,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+14,C=C1CCCC2C=CN=CN1C2C,-4.99,High,85.5,True,Yes,4.0,88.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+15,CNC1=C(O)C2(CC=CC1)CC2O,-6.74,Low,85.5,True,No,2.5,77.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+17,C=CC12C3CCC1N2OC3C1CO1,-6.05,Low,85.5,True,Yes,4.0,81.0,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, aziridine",True,Low,0,False,2,0
+18,CC1CC1C12CC(N)CN3C(C1)C32,-6.21,Low,85.5,True,Yes,3.5,81.7,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+19,O=CN=C1C2=CNC1C1NC1C2O,-8.66,Low,66.5,True,No,2.0,58.7,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, aldehyde",True,Low,0,False,2,0
+20,C=C1CC12C(CC)C2(NO)C(C)O,-6.75,Low,85.5,True,No,2.5,77.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+22,CC(C)C,-4.84,High,85.5,True,Yes,4.0,73.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+23,CN,-6.35,Low,76.0,True,Yes,3.0,57.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+24,CC1CCCC2C(O)C2C1C,-5.39,Medium,85.5,True,Yes,3.5,84.5,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+25,C,-5.23,Medium,85.5,True,Yes,4.0,65.1,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+26,CC1C2C3=CC(CON12)CC1CC31,-5.42,Medium,85.5,True,Yes,4.0,87.4,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+27,NCC1C2CC3CC(O)C1OC2C3,-7.12,Low,76.0,True,Yes,2.5,76.6,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+29,CC1CC12C1CNC(N)C3OC2C31,-7.09,Low,76.0,True,Yes,2.5,75.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+32,C=C1CCC2CC1(N)C1(CN1)C2C,-6.54,Low,85.5,True,Yes,3.0,80.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+33,C#CC=CC1C2CC3OOC2(C)C31,-5.54,Medium,85.5,True,Yes,4.0,87.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+35,C=COC(=COC(=N)C(C)O)CC,-6.41,Low,85.5,True,Yes,2.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+36,C=CC1C2NC(C)=NC=CC3C2N13,-6.33,Low,85.5,True,Yes,3.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+37,C1=C2C3C4CC5CC6=NN5C6C14C23,-5.74,Medium,85.5,True,Yes,4.0,91.9,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+38,CCC(C)CC,-4.54,High,85.5,True,Yes,4.0,80.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+39,CCC(C)C(C)C=O,-5.16,Medium,85.5,True,Yes,4.0,76.3,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+41,CC1CC12C1=CC3CCN1CCC32,-4.95,High,85.5,True,Yes,4.0,92.4,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+44,CC(N)C1(C(N)CO)CC1OC=O,-8.7,Low,57.0,True,No,1.5,56.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+45,CC1CC2(CC13CC=C=N3)OC2C,-5.43,Medium,85.5,True,Yes,4.0,87.1,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+47,CCCC,-4.77,High,85.5,True,Yes,4.0,74.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+48,CCC(N)CC,-5.73,Medium,85.5,True,Yes,3.5,70.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+49,CC1(C)C2C=CC2C1SC1CC1,-4.49,High,85.5,True,Yes,4.0,95.8,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+50,CCC1CCOC1C=CN(C)C=O,-5.79,Medium,85.5,True,Yes,4.0,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+51,C=COC#CN(CC)C(N)=NN=O,-7.21,Low,76.0,True,Yes,2.5,66.5,Low,Low,Medium,Low,False,Medium,2,False,High,nitrosamine,True,Low,0,False,2,0
+53,C=C1C=CC(C=NC(=N)COC)=C1,-5.99,Medium,85.5,True,Yes,3.5,79.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+56,O=C1COCC2C3NCC23NC1=S,-7.73,Low,66.5,True,Yes,2.5,64.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+57,CCC1CN2C=C(C)C1CCC2,-4.72,High,85.5,True,Yes,4.0,92.1,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+59,CCC,-4.92,High,85.5,True,Yes,4.0,71.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+60,CCOC(C)C,-5.19,Medium,85.5,True,Yes,4.0,72.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+61,CC(C1CO1)C1(C2CC2)CCO1,-5.54,Medium,85.5,True,Yes,4.0,84.3,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+62,CCC(C)(C)CN,-5.65,Medium,85.5,True,Yes,3.5,72.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+65,C=C(NO)C1CCCC1,-5.83,Medium,85.5,True,Yes,3.0,78.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+66,C=C(O)C(C)C,-5.35,Medium,85.5,True,Yes,3.5,74.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+67,CC1CCCC2C(C)C12C,-4.38,High,85.5,True,Yes,4.0,91.9,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+68,N=CN(C=CC1NCC1O)C(=O)O,-8.4,Low,47.5,True,No,1.5,62.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+69,C=C1NC2C=C(ONC2)C2CC12C,-6.38,Low,85.5,True,Yes,2.5,79.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+70,C=C(N)C1CCC2C1C2S(N)(=O)=O,-7.81,Low,76.0,True,Yes,2.0,68.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+71,CC(C#N)C=CC(=O)NCCC=O,-7.04,Low,76.0,True,Yes,2.5,66.7,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+72,N#CC(N)C1CC2(CC2)CN1C#N,-7.24,Low,76.0,True,Yes,2.5,70.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+73,CC(=O)C(C)N,-6.6,Low,76.0,True,Yes,3.0,61.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+74,CCC(C)(C)NC=O,-5.97,Medium,85.5,True,Yes,3.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+75,CCN(C)C(C)C,-5.18,Medium,85.5,True,Yes,4.0,72.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+76,CC=CSNC(CC)C(C)N,-5.95,Medium,85.5,True,Yes,3.0,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+77,CCC(C)CN,-5.81,Medium,85.5,True,Yes,3.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+78,C=C(C)C(=CC=N)OC,-5.65,Medium,85.5,True,Yes,3.5,75.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+79,CNC(C)C(C)N,-6.71,Low,76.0,True,Yes,2.5,61.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+81,CC(C)(CCN)C1=NNC=CCN1,-7.24,Low,76.0,True,No,2.0,69.5,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+82,CCNC(O)=NN=c1[nH]ccn1C,-7.82,Low,76.0,True,No,2.0,64.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+83,CNC#CC(C)=CC1=C(C)C=CC1,-5.16,Medium,85.5,True,Yes,3.5,84.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+85,NCCC1CC1CO,-6.86,Low,76.0,True,Yes,2.5,65.0,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+86,CNC1C(C)C(C)C1C,-5.46,Medium,85.5,True,Yes,3.5,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+87,CC1=NCNC1C=N,-6.84,Low,76.0,True,Yes,2.5,65.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+89,C=CC(C)(C)C(C)C,-4.41,High,85.5,True,Yes,4.0,83.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+90,CCN(C)C(C)(C)C,-5.03,High,85.5,True,Yes,4.0,75.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+91,CCC(C)CO,-5.71,Medium,85.5,True,Yes,3.5,69.4,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+92,C=CC(OCC)C1CC12CNNN2,-7.21,Low,76.0,True,No,2.5,69.3,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+93,O=CN(O)C(=O)C(CO)OC=NO,-9.24,Low,57.0,True,No,1.5,50.0,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+95,C=CC1NC(=C)CC=C(N)C1=O,-6.89,Low,76.0,True,Yes,2.5,69.7,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+96,NC1C=COCC1,-6.35,Low,76.0,True,Yes,3.0,66.8,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+98,C=CCNC=NC1CNN(C)C1=O,-7.63,Low,66.5,True,Yes,2.5,60.2,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+100,OC1CC2CCC(O2)C2=CC2=C1S,-6.12,Low,85.5,True,Yes,3.0,83.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+101,CCOC1C=CC(O)C1=C(C)CC,-5.61,Medium,85.5,True,Yes,3.5,82.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+102,C=C1C(C)OCC1C1CC1C1=CO1,-5.32,Medium,85.5,True,Yes,4.0,88.2,Medium,Low,Low,Medium,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+103,COC1CC(=O)NN=C1NC(C)=O,-8.07,Low,66.5,True,Yes,2.0,59.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+104,C=C1COCC1C=NCC#CC#N,-6.31,Low,85.5,True,Yes,4.0,72.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+106,C=C(OO)C(C)(CC)CC,-5.12,High,85.5,True,Yes,3.5,84.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+107,CC1CCCC1O,-5.67,Medium,85.5,True,Yes,3.5,73.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+108,CCC(C)(C)CO,-5.55,Medium,85.5,True,Yes,3.5,72.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+109,CC1CCC1C,-4.73,High,85.5,True,Yes,4.0,80.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+110,CC1CC1(C)CO,-5.74,Medium,85.5,True,Yes,3.5,72.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+111,C=CC(=C)C1NCC2=C(N)C1CC2,-6.24,Low,85.5,True,Yes,3.0,79.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+112,CC(S)N(C(=O)CC=O)C1CC1,-6.35,Low,85.5,True,Yes,3.5,73.1,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+113,C=CC1=NCCN(C(C)C#N)N=C1,-6.39,Low,85.5,True,Yes,4.0,72.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+114,CCC(C)(C)C1(N)C(C)N1C(C)=O,-6.23,Low,85.5,True,Yes,3.5,76.6,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Medium,2,False,2,0
+115,N=C1Oc2cc1c(O)c1c2COC1,-6.7,Low,85.5,True,Yes,2.5,81.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+116,C=C(OCO)C(N)C=NC=C(C)C,-6.98,Low,85.5,True,Yes,2.0,69.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+117,CNCC1CCC2(CCON2)CN1,-7.37,Low,76.0,True,No,2.5,66.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+119,CC1(C)OCNC2C(C3CS3)C21,-5.99,Medium,85.5,True,Yes,3.5,80.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+120,CO[SH](C(C)=O)C1CC2COC=C21,-6.09,Low,85.5,True,Yes,3.5,80.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+121,CC12C=C(N)N=C1N=C(O)CCC2,-6.73,Low,85.5,True,Yes,2.5,79.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+123,C=C1COCC2C(C#N)CCC12N,-6.66,Low,85.5,True,Yes,3.5,75.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+125,CN1CCC=NCC1=NN=CC#N,-6.84,Low,76.0,True,Yes,3.5,68.8,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+126,CC1NC1COOC(=O)C=NN,-8.37,Low,57.0,True,No,1.5,57.2,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+127,CCC1CC2C1OC=CCC1CN12,-5.34,Medium,85.5,True,Yes,4.0,85.9,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+128,CCC1=CC23ON=CC2C2C3C12N,-6.56,Low,85.5,True,Yes,3.5,80.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+130,CC1COC(O)C1NC(C=O)CN,-8.56,Low,66.5,True,No,2.0,55.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Low,0,False,1,0
+131,CCC(O)C(N)C(C)(C#N)C1CC1,-6.89,Low,85.5,True,Yes,2.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+132,CC1CC2C3C4OC4C2C3(N)C1,-6.35,Low,85.5,True,Yes,3.5,87.0,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+133,CCC(N)C(C)(N)CO,-7.71,Low,66.5,True,No,2.0,58.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+134,CC1C=C(O)CC1,-5.32,Medium,85.5,True,Yes,3.5,78.9,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+135,CCCCC(C)O,-5.48,Medium,85.5,True,Yes,3.5,73.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+136,CC=C(CC)C(=CC)ONC,-5.24,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+137,CCSC=NNC(CC)CC,-5.31,Medium,85.5,True,Yes,3.5,81.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+138,CC12C(CN)C3OC1C1(CC1)C32,-6.3,Low,85.5,True,Yes,3.5,87.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+139,CC=CN(CC)C(C)=N,-5.52,Medium,85.5,True,Yes,3.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+140,CC(O)CC1(CN)CCCC1C,-6.25,Low,85.5,True,Yes,3.0,77.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+141,NC1=C2C3CN=C3CCN2C2=CC21,-6.56,Low,76.0,True,Yes,3.0,78.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+143,CC1(CC=CO)C2CC=CNN1C2,-6.09,Low,85.5,True,Yes,3.0,84.3,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+144,CCN(C=O)OC1CC1O,-7.07,Low,76.0,True,Yes,3.0,62.4,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+146,CC(CO)C1(N2CC2)C=CCC1,-5.99,Medium,85.5,True,Yes,3.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+148,CC1C=C(O)CNC1CN,-7.25,Low,76.0,True,No,2.5,65.8,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+149,C#CC(=C)C(CCC)C1CC(N)C1,-5.41,Medium,85.5,True,Yes,3.5,84.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+150,C=CC1C(C)C12CCCN2,-5.46,Medium,85.5,True,Yes,3.5,80.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+152,CC(C)(C#N)C=C1CC(=O)N1,-6.42,Low,85.5,True,Yes,3.5,73.1,Medium,Low,Medium,Low,False,Medium,2,False,High,beta_propiolactam,True,Medium,2,False,2,0
+153,CC=CNC1=C(C=N)CC=CNC1,-6.44,Low,85.5,True,No,3.0,77.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+156,CC1C2ON=C3CCN3C12C1CO1,-6.51,Low,76.0,True,Yes,4.0,77.0,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+158,C#CC(CO)C12CC(C)N(C)C1C2,-6.18,Low,85.5,True,Yes,3.5,74.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+160,CC(=C(C=O)CC#N)[SH](C)N=O,-6.42,Low,85.5,True,Yes,3.0,76.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+161,CCC1(CN)CC(C)C(N)C1(C)C,-6.27,Low,85.5,True,Yes,3.0,79.7,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+163,C#CCC1CC2NNC3CNCC132,-7.29,Low,66.5,True,No,2.5,68.5,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+164,C#CC1C2C3C(=NO)C3=NC12CO,-7.55,Low,76.0,True,Yes,2.0,68.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+166,CC(CO)C1C(N)C1O,-7.87,Low,66.5,True,No,2.0,57.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+167,CCCn1cc(N)c(C)c1C,-5.52,Medium,85.5,True,Yes,3.5,81.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+168,CCC(O)CC,-5.63,Medium,85.5,True,Yes,3.5,70.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+169,CCC(C)C(C)C,-4.46,High,85.5,True,Yes,4.0,82.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+171,CCCOCC(C)CC,-4.8,High,85.5,True,Yes,4.0,81.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+172,CCC(CC(C)=NOC=O)NO,-7.04,Low,85.5,True,Yes,2.0,68.6,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+174,C=CCC1CC1(NC)C(O)CC,-6.14,Low,85.5,True,Yes,3.0,76.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+175,CCC(C=CC=CN)N(C)O,-6.45,Low,85.5,True,Yes,3.0,71.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+177,Cc1cscc1OC1COC(=O)C1,-5.75,Medium,85.5,True,Yes,4.0,83.1,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+178,CC1(C2CO2)CC1(O)C(O)C=O,-7.82,Low,66.5,True,Yes,2.0,62.6,Low,Low,Low,Low,False,Low,0,False,High,"epoxide, aldehyde",True,Low,0,False,2,0
+179,CCC1CCNCC1C1CC1CN,-6.31,Low,85.5,True,Yes,3.0,78.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+183,CC(CN(O)C(=O)CN)C1(C)CO1,-7.76,Low,76.0,True,Yes,2.0,63.7,Low,Low,Medium,Low,False,Medium,2,False,High,"epoxide, primary_aliphatic_amine_on_reactive",True,Medium,2,False,2,0
+184,C=CC(C(C)CC)C1CN1C=NN,-6.1,Low,85.5,True,Yes,3.5,77.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+185,C=C(C)C1=CCC(=C)C(CO)C1,-5.22,Medium,85.5,True,Yes,3.5,84.6,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+188,CC1C=CC(C)(C)N(C=O)C1C,-5.4,Medium,85.5,True,Yes,4.0,80.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+189,C=C(CC)N(C)c1cc1=NC=O,-5.99,Medium,85.5,True,Yes,4.0,73.6,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,True,0,0
+190,CCOC1=CC(C)C=C(N)C1,-5.74,Medium,85.5,True,Yes,3.5,79.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+191,C#CCCCN1CC(O)C1C(C)N,-7.19,Low,76.0,True,Yes,2.5,65.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+194,CC(CO)C1CCC2C=C1C(N)O2,-6.86,Low,85.5,True,Yes,2.5,74.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+195,CN=C(CN)N1CC(CC=O)C1=O,-7.83,Low,66.5,True,Yes,2.5,59.3,Low,Low,Medium,Low,False,Medium,2,False,High,"beta_propiolactam, primary_aliphatic_amine_on_reactive, aldehyde",True,Medium,2,False,2,0
+197,C=CCC1C(C=CN)C1C=CO,-6.01,Low,85.5,True,Yes,3.0,81.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+198,C=CC1(C(=C)C)C=CN1,-5.39,Medium,85.5,True,Yes,3.5,77.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+199,CCC(C=O)=C1COC(=O)CC1=O,-6.75,Low,76.0,True,Yes,3.5,69.7,Low,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,False,1,0
+200,C=CCC=CNC1=CCCCC=C1,-4.71,High,85.5,True,Yes,3.5,91.2,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+201,C#CC(N)(C(O)O)C(N)C=NCC,-9.21,Low,47.5,True,No,1.5,49.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+202,C=CC(=C)CCN(C)C1CC1NC,-5.71,Medium,85.5,True,Yes,3.5,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+203,C=CN(CC)C(CC1CO1)C(=C)C,-5.19,Medium,85.5,True,Yes,4.0,83.0,Medium,Low,Medium,Medium,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+204,C=C(OCCCCC=O)C1CCO1,-5.75,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+205,C=C1C=CC2(C)COC(=O)N2C1,-5.78,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+207,CC1CC2(C#N)CC=CNN=C1O2,-6.48,Low,85.5,True,Yes,3.5,78.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+208,CNC1=CCC(CC2(CN)CC2)=C1,-6.13,Low,85.5,True,Yes,3.0,81.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+210,CCNC(=N)N1C(C)C(CO)C1C,-7.28,Low,76.0,True,No,2.5,68.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+211,C=C(C)C1OC2CN=CCC13CC23,-5.45,Medium,85.5,True,Yes,4.0,86.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+212,C=C(N)C(C=NO)CO,-7.76,Low,76.0,True,No,2.0,59.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+213,N=C1CC2OC3CCC4CC4(C1)C32,-5.69,Medium,85.5,True,Yes,3.5,90.4,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+214,CC=C(CN)C1=COCC1=CC,-5.8,Medium,85.5,True,Yes,3.5,79.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+215,CC1NC(=N)C2C3CC12CCN3C,-6.59,Low,85.5,True,Yes,2.5,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+216,CC1C=NOCCCOC(=O)N1,-6.81,Low,85.5,True,Yes,3.5,70.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+217,N=CC(O)C=C1CC2=CNC2=CO1,-7.15,Low,85.5,True,No,2.0,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+219,C=CC1NNC(=CC)C(C)(N=S)N1,-7.0,Low,85.5,True,No,2.5,71.1,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+220,C#CC1C(N)C(C)(CN)C2(C)CC12,-6.83,Low,85.5,True,Yes,2.5,73.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+221,C=CN1C=CC=NCC=CC1=C,-5.16,Medium,85.5,True,Yes,4.0,82.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+222,CC(CC1CO1)N(O)C(=N)NC=O,-8.08,Low,76.0,True,No,2.0,63.3,Low,Low,Medium,Low,False,Medium,2,False,High,"epoxide, aldehyde",True,Medium,2,False,2,0
+224,CC1NC(C=NS)C1C(=N)NC=O,-8.06,Low,66.5,True,No,2.0,64.0,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+225,C#CC1(N)C=CN2C(C)CC2C1C,-6.15,Low,85.5,True,Yes,3.5,76.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+226,CCC(C)(N=CO)C1CNC1CN,-7.42,Low,76.0,True,No,2.0,68.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+227,CNN=C1C=CC2CNCC3C1C23,-6.77,Low,76.0,True,Yes,2.5,74.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+229,CN(CC#N)C1C(O)CC1(C)C,-6.56,Low,85.5,True,Yes,3.5,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+231,C#CCNC1(C)CNC(C)(ON)C1,-7.61,Low,76.0,True,No,2.5,63.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+232,CN1CC(CC#N)CC(=O)[S+]1CN,-7.39,Low,76.0,True,Yes,2.5,65.7,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+233,C=CCC1OC(C)C1C=CN(C)N,-6.13,Low,85.5,True,Yes,3.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+234,C=CC1OCCN2CC2C2C(N)C12,-6.85,Low,76.0,True,Yes,3.0,71.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+235,CC1CC(O)(C2CC2)CC1N,-6.52,Low,85.5,True,Yes,2.5,75.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+236,NC=CCNC(=CC1CC1)C1CO1,-6.73,Low,85.5,True,Yes,2.5,75.2,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+237,C=C1C(=O)CC2C(CC)CC12,-5.12,High,85.5,True,Yes,4.0,85.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+238,C=CC(C=CC)C(CO)=NC,-5.88,Medium,85.5,True,Yes,3.5,73.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+239,COC(=CCN)C1=CC1,-6.15,Low,85.5,True,Yes,3.5,71.5,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+243,C=C(C)C(CCN)C(C)CC,-5.22,Medium,85.5,True,Yes,3.5,82.4,Medium,Low,Medium,Medium,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+246,CNC1=CC(OC)CCC1(C)C,-5.51,Medium,85.5,True,Yes,3.5,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+247,C=C(C)C(C)(NC)OCC,-5.63,Medium,85.5,True,Yes,3.5,74.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+248,CCC(C)C(C)(O)C1(C)NC1C,-6.18,Low,85.5,True,Yes,3.0,77.9,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+249,COC(CCO)OC1=CC=CNC1,-6.94,Low,76.0,True,Yes,2.5,69.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+250,CC(O)C1CCC2OCCC1C2N,-6.93,Low,85.5,True,Yes,2.5,73.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+252,CCNC(=O)C1C(C)C1NC=NN,-8.07,Low,66.5,True,No,2.0,61.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+253,COC1=CC=C(CN)C2C(N)C12,-7.22,Low,76.0,True,Yes,2.0,69.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+255,CC(=O)OCC1C2CCOC(C)C21,-5.98,Medium,85.5,True,Yes,4.0,78.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+258,CC(CO)C1CCN=C1NN=O,-7.27,Low,76.0,True,Yes,2.0,68.7,Low,Low,Medium,Low,False,Medium,2,False,High,nitrosamine,True,Low,0,False,2,0
+259,C=C(C)C12CC3C=C(CN)C1C2C3,-5.51,Medium,85.5,True,Yes,3.5,91.3,High (>90%),Low,Medium,Medium,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+261,ON=COCCC1C=CCC=CN1,-6.53,Low,85.5,True,Yes,3.0,76.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+262,C=CC1OC(=O)C1=CN(C)C=NO,-6.96,Low,76.0,True,Yes,2.5,69.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+263,C=CC=CN=C1COC(=O)OC1C,-5.92,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+264,C#CC1CC2CCCC(=N2)N1ON,-6.73,Low,76.0,True,Yes,3.0,73.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+266,CCC=CC(=C(C)C#N)C1CNO1,-6.01,Low,85.5,True,Yes,3.5,79.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+267,CC1CC2=C(N)C1C=NNCC=C2,-6.59,Low,85.5,True,Yes,3.0,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+268,CCC1OC2(O)C3CCCC2C1C3,-5.68,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+269,CC(O)CCC1C2C=CCC1ON2,-6.47,Low,85.5,True,Yes,2.5,77.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+270,C=CNC1CCC(C)(C=C)C1C=C,-4.92,High,85.5,True,Yes,3.5,88.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+271,NN=C(N)C(CCO)CCC=O,-8.4,Low,57.0,True,No,1.5,57.4,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+272,C=CC(=NC(C)=O)c1cocc1N,-6.52,Low,85.5,True,Yes,3.0,76.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+275,CC1CC(=O)NN1C1=CCC(N)=C1,-7.09,Low,76.0,True,Yes,2.5,71.4,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+276,C=CNC1=C2CC(NCC2C)C1C,-5.89,Medium,85.5,True,Yes,3.0,81.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+278,CCC1(C)OC=CC2C(CO)CC21,-5.67,Medium,85.5,True,Yes,3.5,84.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+279,CC1=CC2C(N)N(C)C12,-6.38,Low,76.0,True,Yes,3.0,69.7,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+280,CN=C1N2COCCC1(N)C(C)C2,-6.94,Low,76.0,True,Yes,3.0,70.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+281,CC1CNCC2C(C)CC2(N)C1=O,-7.1,Low,76.0,True,Yes,2.5,70.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+283,CCNC1(C2(C)C=C2)CC2CC1=N2,-5.78,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+284,CCC(CN1C=C1CN)OC(N)=O,-7.59,Low,76.0,True,Yes,2.0,66.5,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, primary_aliphatic_amine_on_reactive",True,Medium,2,False,2,0
+285,CCCOC(N)=CC1=CONCC1,-6.69,Low,85.5,True,Yes,3.0,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+286,C=C(C)C=CC1COC1(C)C1CO1,-5.41,Medium,85.5,True,Yes,4.0,84.0,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+287,CCC(O)C1CN(C)C(=O)N1,-7.17,Low,76.0,True,Yes,2.5,64.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+288,C=C1CCC2N=C2OC(OCC)=N1,-5.95,Medium,85.5,True,Yes,4.0,80.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+289,CC(C)C(CN)C(O)CC=CCN,-7.35,Low,76.0,True,No,2.0,67.3,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+291,C=C=CNC(=N)CC1OCC(C)O1,-6.66,Low,85.5,True,Yes,3.0,74.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+292,CCNC=CC1CC(O)C1C=NO,-7.19,Low,85.5,True,No,2.0,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+293,CCC1C(=S)NC2CC2N1C,-6.01,Low,85.5,True,Yes,3.5,75.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+294,C=CNC(=C)N1C=NC=CC=C1C,-5.61,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+295,CC1C=COC2C(C)C12C1CO1,-5.54,Medium,85.5,True,Yes,4.0,84.1,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+297,C#CC(C)C(C#C)C1(C)CC1CO,-5.72,Medium,85.5,True,Yes,3.5,78.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+298,C#CCNC=C(C#N)C(C)OCN,-7.43,Low,76.0,True,Yes,2.0,63.1,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+299,C=CCC=CC1NCCC(C)C1=C,-5.03,High,85.5,True,Yes,3.5,86.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+300,CCNC=CC1CCOC=CC1O,-6.46,Low,85.5,True,Yes,3.0,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+301,CC1=CC(C)(C)C2C(C)OCN12,-5.2,Medium,85.5,True,Yes,4.0,84.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+303,CC1=C2OC(NC2N)C(=N)N=CN1,-8.55,Low,47.5,True,No,1.5,62.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+304,CC1CC1CC1CCC(N)C12C=C2,-5.41,Medium,85.5,True,Yes,3.5,90.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+305,CC(=O)N=C1C2CON=C3N1CN32,-7.31,Low,66.5,True,Yes,3.5,69.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+307,O=C1N(C=NO)NC2CCC3CC132,-7.36,Low,76.0,True,Yes,2.0,72.0,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+308,C=CC1CCC12CC(CC)C(N)N2,-6.1,Low,85.5,True,Yes,3.0,81.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+309,C=CC1(C)CCC(O)C2(O)CNC12,-7.27,Low,76.0,True,No,2.5,69.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+310,C=C(C)OCc1cn(CC=O)cn1,-6.14,Low,85.5,True,Yes,4.0,75.1,Medium,Low,Medium,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,False,1,0
+311,CC1C=CC2NN(N1)C(=N)C2C#N,-7.73,Low,76.0,True,No,2.0,67.7,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+312,CC1C2C3(O)CNC1(C1CO1)C23C,-7.14,Low,76.0,True,Yes,2.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+314,CC(C=N)C(N)CNCC=CCO,-8.02,Low,66.5,True,No,2.0,61.7,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+315,C#CC(O)(CN)c1cccc(N)c1,-7.54,Low,76.0,True,No,2.0,66.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,"unsubstituted_aniline, primary_aliphatic_amine_on_reactive",False,Medium,2,False,1,0
+317,CC1CNC(C)C(NCC=NN)C1,-7.49,Low,76.0,True,No,2.0,66.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+320,CNC(=O)N(N)C(=O)C1(C)CC1=O,-8.24,Low,57.0,True,No,1.5,59.3,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+322,CC1(CN)NCCC2CNC21C,-7.37,Low,76.0,True,No,2.5,66.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+324,CC1OC2CC2N2CC2C1C=O,-6.42,Low,76.0,True,Yes,4.0,72.7,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, aldehyde",True,Low,0,False,2,0
+326,CC1CC2(CC2C)C(O)C2CC12,-5.43,Medium,85.5,True,Yes,3.5,87.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+329,CNC(C)(CC(C)N)C(=O)COC,-7.37,Low,76.0,True,Yes,2.0,63.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+330,C1CC2C3CC4C3C2C2CC42CO1,-5.2,Medium,85.5,True,Yes,4.0,93.0,High (>90%),Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+331,CC1CC(C)(C2OC2C)C(=O)CN1,-6.46,Low,85.5,True,Yes,3.5,75.1,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+333,C=C(O)C1CC23CCNC2(C)C1C3,-5.9,Medium,85.5,True,Yes,3.0,89.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+334,C=CC1CN=CC2(C)CC=C1N2C,-5.34,Medium,85.5,True,Yes,4.0,83.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+335,C=C1CC(C)(C)C(C)(N=O)NO1,-5.95,Medium,85.5,True,Yes,3.5,80.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+336,CC(=O)CC12CC1CCC2C,-5.01,High,85.5,True,Yes,4.0,87.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+338,C=CC=CC(NC(=O)CC)C(=C)C,-5.52,Medium,85.5,True,Yes,3.5,80.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+339,CC=CC12CCCOC(C)C1N2,-5.88,Medium,85.5,True,Yes,3.5,80.4,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+340,CCC(N)C(C=CNC)=C(C)C,-5.98,Medium,85.5,True,Yes,3.0,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+342,CCOC1C=C(C)CC=C1CO,-5.77,Medium,85.5,True,Yes,3.5,78.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+343,CC=CC(N)C1CCCC1O,-6.43,Low,85.5,True,Yes,3.0,74.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+344,CCOC(CCCN)=C1CO1,-6.34,Low,85.5,True,Yes,3.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, primary_aliphatic_amine_on_reactive",True,Low,0,False,2,0
+346,CCC(O)CC(C)(CC)N(C)C,-5.58,Medium,85.5,True,Yes,3.5,77.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+347,CNCC(C)(C(=O)CO)C1CC1,-6.96,Low,76.0,True,Yes,2.5,67.8,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+348,CCCCC1(CC)C(C)CC1O,-4.98,High,85.5,True,Yes,3.5,88.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+349,CC1COC(C)(C2CN2)C12CNC2,-7.01,Low,76.0,True,Yes,2.5,72.4,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+350,CNC1CCC(C)C1(C)C,-5.24,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+351,CC1CC2N(C)CC1C2(C)CN,-6.13,Low,85.5,True,Yes,3.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+352,CCN=CC=C(NCN)C(C)C,-6.5,Low,85.5,True,Yes,3.0,71.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+353,CCC(C)C(C=CNC)CS,-5.34,Medium,85.5,True,Yes,3.0,80.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+354,NC1(C2CC2)CC2CON=CC1C2,-6.34,Low,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+355,CCC1(CNN)CC(N)OC=CO1,-7.85,Low,76.0,True,No,2.0,65.2,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+356,CN1NCCC12C(=O)NC2(O)C=O,-8.94,Low,66.5,True,No,2.0,51.6,Low,Low,Medium,Low,False,Medium,2,False,High,"beta_propiolactam, hydrazine, aldehyde",True,Medium,2,False,2,0
+358,C=C(CC(C=O)CN)c1ccn[nH]1,-7.12,Low,85.5,True,Yes,2.0,71.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Low,0,False,1,0
+359,N#CCC=C1N=NC(=C(N)S)CN1,-7.41,Low,85.5,True,No,2.0,73.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+360,OC12CC1C1CCC=NN=NN1C2,-6.81,Low,85.5,True,Yes,3.0,76.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+361,C=C(CN)C12CC=CNON(C1)C2,-7.02,Low,76.0,True,Yes,2.5,73.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+362,CCC1=CC(=C2NS2)C(=O)C1CO,-6.79,Low,85.5,True,Yes,2.5,77.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+363,C=CNC(=CNC#CC)C(=O)CC,-6.4,Low,85.5,True,Yes,3.0,71.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+365,CC(=S)N=CC1COC(=O)C(=O)O1,-7.14,Low,76.0,True,Yes,3.0,66.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+366,CC(=O)NC1=C2CNC(C2)OC1C,-7.04,Low,76.0,True,Yes,2.5,70.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+367,CCC1CNC2OC1CCC2(C)C,-5.45,Medium,85.5,True,Yes,3.5,85.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+368,CC=C(N)C1(CC)NCC(O)C1C,-7.08,Low,85.5,True,No,2.5,71.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+369,CCC(C)C1CNC(C)CC1CO,-6.02,Low,85.5,True,Yes,3.0,79.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+370,Cc1coc2c1C(O)=NCC2C,-5.83,Medium,85.5,True,Yes,3.5,84.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+372,C=CCC=C1CN2CCCCC1C2,-4.78,High,85.5,True,Yes,4.0,89.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+373,C=C1CC(C)C2CNC(C)NC12,-6.11,Low,85.5,True,Yes,3.0,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+374,C=CC1C=CC=C(CC2CO2)N1,-5.82,Medium,85.5,True,Yes,3.5,79.6,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+375,CCC1OOCC1=CC(N)C(=N)N,-7.96,Low,66.5,True,No,1.5,66.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+377,NCC1NC12CCC1COC12,-7.39,Low,66.5,True,Yes,2.5,68.1,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, primary_aliphatic_amine_on_reactive",True,Low,0,False,2,0
+378,C=C1CCOC(CO)C1COCC,-6.3,Low,85.5,True,Yes,3.5,74.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+379,CC#CC(C)OC1=COCCNO1,-6.41,Low,85.5,True,Yes,3.5,72.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+381,C=C1C(=CN)CNCC=CC1CN,-7.39,Low,76.0,True,No,2.0,67.5,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+383,CN1NC2CCC(=NC1=O)OC2,-6.9,Low,76.0,True,Yes,3.0,73.4,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+384,C=CCC1=C(C(C)CC(N)=O)CS1,-5.85,Medium,85.5,True,Yes,3.5,82.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+386,CC1C2C=CC=CCC(C3CC3)C12,-4.32,High,85.5,True,Yes,4.0,98.1,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+387,CN1N=CC2C3CCN2OC3C1=N,-7.02,Low,76.0,True,Yes,3.0,71.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+388,CC1CC2CN2CC2NCC2(C)C1,-5.88,Medium,85.5,True,Yes,3.5,80.7,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+389,NC1C(N=CC=C=O)CC2OCC21,-7.38,Low,76.0,True,Yes,2.5,66.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+390,CN1NC(C(=O)CC#N)C2OSC21,-7.4,Low,76.0,True,Yes,2.5,67.4,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+391,C=CNC1C(CC(C)CO)=CC1C,-5.99,Medium,85.5,True,Yes,3.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+393,C=COC(=C)C1C=CCC=C1OC,-4.93,High,85.5,True,Yes,4.0,87.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+395,NCC1C(O)CCC1COCCO,-7.98,Low,66.5,True,No,2.0,61.8,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+396,C=CCC1=CNC(=O)C1C(=C)CC,-5.54,Medium,85.5,True,Yes,3.5,82.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+398,CC1COCC2CC(NC#N)CC12,-6.31,Low,85.5,True,Yes,3.5,78.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+399,C=CN=CC(=C)C1C=NNCC1O,-7.03,Low,76.0,True,Yes,2.5,69.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+400,O=C1N=CC=C(NO)C=C2OCC12,-7.41,Low,76.0,True,Yes,2.0,69.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+401,C=CC(=O)C1C=CN(NC)C(=N)N1,-7.71,Low,76.0,True,No,2.0,63.6,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+404,CCC=CC1=C(C=O)CNCCN1,-6.66,Low,85.5,True,Yes,2.5,71.1,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+405,CC(=N)NNC1CN(C(N)=O)C1=O,-9.14,Low,47.5,True,No,1.5,54.5,Low,Low,Medium,Low,False,Medium,2,False,High,"beta_propiolactam, hydrazine",True,Medium,2,False,2,0
+406,CC1C=CC2CC3ON=CC3C12C,-5.25,Medium,85.5,True,Yes,4.0,89.2,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+407,CC1=CC(C)(N)CC1(C)C(C)O,-6.28,Low,85.5,True,Yes,3.0,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+408,C=CC(C#N)NC1C(C)C1C=NN,-7.33,Low,76.0,True,Yes,2.0,68.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+409,C#CCC1C2OC(C#C)C=C(C)C12,-5.35,Medium,85.5,True,Yes,4.0,81.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+410,CC1=NN=C2CC(CC=N2)OC1C,-6.03,Low,85.5,True,Yes,4.0,80.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+411,C=C1COC2C=CC(O1)C2NCC,-6.24,Low,85.5,True,Yes,3.5,75.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+412,CCC(=CSC)C1(C)CC(C)(C)O1,-4.44,High,85.5,True,Yes,4.0,94.0,High (>90%),Low,Low,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+413,C#CC=CC1CC(O)C(OC=C)C1,-5.89,Medium,85.5,True,Yes,3.5,77.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+414,C=C1CC(C)C(N(C)N(C)C=O)C1,-5.76,Medium,85.5,True,Yes,4.0,76.2,Medium,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Medium,2,False,1,0
+415,CC(N)C1C=CCOC(O)C1=NO,-7.99,Low,76.0,True,No,2.0,64.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+416,C=CC1C(=C)Cn2c1cc(C)c2C,-4.62,High,85.5,True,Yes,4.0,91.5,High (>90%),Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+419,CC1CN(C=O)C2C(O)C2C1(C)N,-7.77,Low,66.5,True,Yes,2.0,63.5,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+420,CN1CC(CO)C1C1(C)CCOC1,-6.53,Low,76.0,True,Yes,3.0,72.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+421,CC1NC2C(O)NCC2C2C(N)C12,-8.48,Low,57.0,True,No,2.0,61.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+424,C=C1C2C(N)C(N1C)C2(C#N)CC,-6.63,Low,85.5,True,Yes,3.5,77.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+426,C=CN(C=C)N(C)C(=O)CC1CO1,-6.22,Low,85.5,True,Yes,4.0,72.2,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, hydrazine",True,Medium,2,False,2,0
+430,C=C1CC1C(=O)N1CCC1CCO,-6.53,Low,85.5,True,Yes,3.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+431,CC=C1OC(=N)C1=C(C)C1NC1C,-6.37,Low,85.5,True,Yes,3.0,81.4,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+432,CCNC1CCC(=N)N2CC1CN2,-7.18,Low,76.0,True,No,2.5,70.9,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+433,C=CC1CC(C=CCNC)CN1C,-5.79,Medium,85.5,True,Yes,3.5,76.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+434,CC1OC12CC1CC(=O)C=NCC12,-6.26,Low,85.5,True,Yes,4.0,78.8,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+435,CC=C(S)C1(CO)CCCC1CN,-6.47,Low,85.5,True,No,3.0,78.7,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+436,CC(N)C1C2OC3CCC2CN31,-6.66,Low,76.0,True,Yes,3.0,76.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+437,CC=C1CN(C=O)CC(C)C1=O,-6.26,Low,85.5,True,Yes,4.0,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+438,C=C1CC2=C(C)C(O)(C=CN1)C=C2,-6.0,Medium,85.5,True,Yes,3.0,81.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+439,CCCONC1=NNCCOC1=O,-7.75,Low,66.5,True,Yes,2.0,62.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+440,C=C1C2(C)CC2OCC12CCC2O,-5.89,Medium,85.5,True,Yes,3.5,83.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+443,C=CC1(CO)C=NNCN1C=N,-7.85,Low,66.5,True,No,2.0,61.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+444,CCC1C=CCCC2CN(C=O)C12,-5.43,Medium,85.5,True,Yes,4.0,83.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+445,CC12CC1C(N)C(C1CN1)CCN2,-7.56,Low,76.0,True,No,2.5,70.2,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+446,CN(C=NOC=N)CC(N)C1CN1,-8.56,Low,57.0,True,No,1.5,57.6,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+448,NCCC1CCOC1(O)C=CCO,-7.84,Low,76.0,True,No,2.0,63.8,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+449,CC(COC=O)=C(C)OC(O)=CN,-7.2,Low,85.5,True,Yes,2.0,69.6,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+450,C=C1NCN=CC1NC1CC2CC21,-6.63,Low,76.0,True,Yes,2.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+451,C=CC(C)CC1NC=COC1C,-5.45,Medium,85.5,True,Yes,3.5,81.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+452,CNN=CN1CC(OO)CCCO1,-7.35,Low,76.0,True,Yes,2.0,67.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+455,CCC1(O)CC(C)C2N(C)C21C=O,-6.59,Low,76.0,True,Yes,3.0,72.8,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, aldehyde",True,Low,0,False,2,0
+457,CCC1OC=NC2=NC1C(C)C=N2,-6.1,Low,85.5,True,Yes,4.0,79.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+461,CCC12C=CN=CN1CCN1CC12,-5.97,Medium,85.5,True,Yes,4.0,77.7,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+463,CCC1CC2(C)C(C)OCOCC12,-5.11,High,85.5,True,Yes,4.0,87.9,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+465,C=CC(C)(C)CC1(CSC)CCN1,-5.09,High,85.5,True,Yes,3.5,87.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+466,CC1C2CC(O)C(CN)C3CC1C23,-6.62,Low,85.5,True,Yes,2.5,79.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+467,CC(C)C1CCC(CCO)C1(N)O,-7.16,Low,85.5,True,No,2.0,72.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+469,C=CCNC=C1CC(O)C(NC)=N1,-7.35,Low,76.0,True,No,2.5,66.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+470,CCC1C2CN(CC(=O)N1C)C2=N,-6.83,Low,76.0,True,Yes,3.0,73.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+471,CC=C1C(=O)c2ccc([nH]2)N2CC12,-6.04,Low,85.5,True,Yes,3.5,82.6,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+472,C=C1NC1CN(C)C=NO,-7.18,Low,76.0,True,Yes,2.5,64.5,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+474,NC1(C2NCC2=NC=NO)CC1O,-9.06,Low,47.5,True,No,1.5,56.8,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+475,C=CC1OCCOC=C(C)NC1=O,-6.63,Low,85.5,True,Yes,3.5,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+476,CN1C2=CNOC(CO)C3C(C2)C31,-7.18,Low,76.0,True,Yes,2.5,73.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+477,C=CC1C(CCCN)C1N(C)C=O,-6.58,Low,85.5,True,Yes,3.5,71.3,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Medium,2,False,1,0
+478,CCC12CCON1N=CC(C)C2=N,-6.21,Low,85.5,True,Yes,3.5,80.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+479,CC1NC=CC2NNNC=C12,-7.6,Low,57.0,True,No,2.5,64.2,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+480,CN1C2C(N)CC3C(C2O)C31,-7.5,Low,66.5,True,Yes,2.5,67.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+481,CC=CC,-4.88,High,85.5,True,Yes,4.0,73.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+483,C=CC1C=CSn2[nH]cc(C)n1[nH]2,-5.95,Medium,85.5,True,Yes,3.0,85.9,Medium,Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+486,CCC1CC1C(C)(CC)C(C)CO,-4.97,High,85.5,True,Yes,3.5,89.8,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+487,C=C(C)C=CCN1C(=O)C1(C)CC,-5.27,Medium,85.5,True,Yes,4.0,82.6,Medium,Low,Medium,Medium,False,Medium,2,False,High,aziridine,True,Medium,2,False,1,0
+488,CNCC1(C)OC(C)=CC1C,-5.67,Medium,85.5,True,Yes,3.5,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+490,C=CC=NC(=O)C=C(CC)OCN,-6.67,Low,85.5,True,Yes,3.0,71.1,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+492,CC1C2OCCC3(CO3)C12,-5.84,Medium,85.5,True,Yes,4.0,77.9,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+493,CCC(N)C(C=CNC)C(C)C,-6.02,Low,85.5,True,Yes,3.0,76.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+494,C=C(C=C1CCCC1N)C(C)=O,-6.01,Low,85.5,True,Yes,3.5,78.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+495,C#CCC(=C)C(N)C1CC1CNC,-6.53,Low,85.5,True,Yes,2.5,72.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+496,C#CC1=NC(C2C=CNC2CO)=N1,-7.42,Low,76.0,True,Yes,2.5,65.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+497,CC=NC=CC(C)(CO)C1CC1N,-6.76,Low,85.5,True,Yes,2.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+499,C#CCC1OCN(C=C)C=CC1=O,-6.03,Low,85.5,True,Yes,4.0,73.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+500,CCC(C)C1=CCCC1CC=NO,-5.07,High,85.5,True,Yes,3.5,90.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+501,C#CC1OCNC(=O)NC(=C)CO1,-7.36,Low,76.0,True,Yes,2.5,64.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+502,CC1=CC#CCOCC(C)C(=O)C1,-5.65,Medium,85.5,True,Yes,4.0,78.3,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+504,OCCC1C2CCC(C2)N(O)C1O,-7.38,Low,76.0,True,No,2.0,71.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+507,OC12C(CCC13CC3)C21OCOO1,-6.64,Low,85.5,True,Yes,3.5,79.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+508,C=NC1=C2C=CC(C)C2(C)CC=N1,-5.1,High,85.5,True,Yes,4.0,88.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+509,CNCC(C)(C(O)=CN)C1CC1C,-6.76,Low,85.5,True,No,2.5,75.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+510,CC1NN=C2CC(C1C)C1CN1C2,-6.26,Low,85.5,True,Yes,3.5,77.6,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+511,CC1OCC2ONCC2CC1C#N,-6.78,Low,76.0,True,Yes,3.0,73.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+512,N#CC1(C=Cn2cccc2)CCC1,-5.12,High,85.5,True,Yes,4.0,89.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+513,CC1CC2CCC(=CC1(C)O)O2,-5.68,Medium,85.5,True,Yes,3.5,83.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+516,C#CC1CCNCC1NC(=O)CC,-6.9,Low,76.0,True,Yes,2.5,67.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+518,COC(=N)NN(C=O)CCNC=O,-8.79,Low,57.0,True,No,1.5,50.8,Low,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Medium,2,False,2,0
+519,CC=CON1C=NCC1(C)COC,-5.96,Medium,85.5,True,Yes,4.0,75.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+520,O=C1NCCC2CC3N=C(N1)C3C2,-6.89,Low,76.0,True,Yes,2.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+522,C=C1CC(O)C(OC#N)C1(C)CO,-7.37,Low,76.0,True,Yes,2.0,68.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+523,C=CCC1CCCC1NC(=N)NC,-6.48,Low,85.5,True,No,2.5,77.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+526,CC1COCC=C2CC(=CC#N)C21,-5.5,Medium,85.5,True,Yes,4.0,84.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+527,C=C1CC(C)C(=NC#N)C2OC12,-6.08,Low,85.5,True,Yes,4.0,78.8,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+529,C=CC1C(C)C(C2CC2CO)C1C,-5.33,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+530,C=C1C2CCC2C1(OCC)C(O)O,-6.76,Low,85.5,True,Yes,2.5,74.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+531,NC(=O)CN1CCC1C=CCCO,-7.61,Low,66.5,True,Yes,2.0,62.8,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+532,C#CC(C=CC=C)C1CNCNC1,-6.32,Low,85.5,True,Yes,2.5,72.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+533,CC(N)CNC=CCC(C)(C)ON,-7.36,Low,76.0,True,No,2.0,67.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+536,N#CC1C2CC(C3OC3CN)CC12,-6.87,Low,85.5,True,Yes,3.0,76.4,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, primary_aliphatic_amine_on_reactive",True,Low,0,False,2,0
+539,CCNC(=N)C1C2C(CC)CC12O,-6.85,Low,85.5,True,No,2.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+540,C#CCC(C#CCNC=NN)CC,-6.82,Low,85.5,True,Yes,2.5,67.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+542,C#CC(CCCC=O)NNC=NC,-7.09,Low,76.0,True,Yes,2.5,64.4,Low,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Low,0,False,2,0
+544,CCNC(=O)C(CN)(ON)C1CC1,-8.31,Low,57.0,True,No,1.5,60.1,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Medium,2,False,1,0
+545,CC1=C(C=C(N)C(=O)C#N)N=NC1,-7.22,Low,76.0,True,No,2.5,71.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+546,C=CNC=NC(C=CCN)=C(C)O,-7.03,Low,85.5,True,No,2.0,71.5,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+547,C=C(CN)C(ONC(C)=O)C(N)=O,-8.91,Low,57.0,True,No,1.5,51.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Medium,2,False,1,0
+548,CC1C(O)C12CC1CNCN1C2C,-6.88,Low,76.0,True,Yes,2.5,72.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+549,CCC1C(N)CC2(CCCO2)C1C,-5.76,Medium,85.5,True,Yes,3.5,84.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+550,CC=C(C(=O)O)N1CCC1C(C)=O,-6.74,Low,85.5,True,Yes,3.5,71.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+551,C=C1CC23CC(O1)OC2C=C(C)S3,-5.15,Medium,85.5,True,Yes,4.0,91.1,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+552,C=CC1COC(CC(C)OCC)C1,-5.13,High,85.5,True,Yes,4.0,84.6,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+553,CC1C2C(=N)NCC(C=NO)C12C,-7.06,Low,85.5,True,No,2.0,76.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+554,CCC1CC2C=C(CN2C=O)N1C,-5.98,Medium,85.5,True,Yes,4.0,75.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+555,C=CN1C(=O)OC(C(=O)CC)C1C,-6.09,Low,85.5,True,Yes,4.0,76.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+556,C#CN1C=COC=CC(C=CC)C1,-5.17,Medium,85.5,True,Yes,4.0,82.2,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+558,C=CC=CC=C1C=NC2CC2C=N1,-5.31,Medium,85.5,True,Yes,4.0,85.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+559,CNN=CC(CO)C1(C2CN2)C=C1,-7.83,Low,66.5,True,No,2.0,64.6,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+560,C=C(NCCC=O)c1cc(N)c[nH]1,-7.18,Low,85.5,True,No,2.0,72.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+561,CNN=C(N=O)N1CC(C)(C)C1=O,-7.26,Low,76.0,True,Yes,2.5,67.5,Low,Low,Medium,Low,False,Medium,2,False,High,beta_propiolactam,True,Medium,2,False,2,0
+563,C=CC(C)(CN)C(C=C)(C=O)OC,-6.53,Low,85.5,True,Yes,3.5,70.5,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Low,0,False,1,0
+564,C=C(C1CC1)N(N)C=NNC(C)=O,-7.32,Low,76.0,True,Yes,2.0,67.9,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+565,C=CN(C)C(=N)CC1CCC(=C)O1,-5.67,Medium,85.5,True,Yes,3.5,82.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+567,NC(=O)NC(CO)=C1CCC1O,-8.52,Low,47.5,True,No,1.5,59.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+568,C=C1C(=O)N2OC13CC3CNC2=O,-7.17,Low,76.0,True,Yes,3.0,71.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+569,CC=C1OC2CC(O)C(N)C1N2,-7.82,Low,66.5,True,No,2.0,64.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+570,CNN=C(CN)C1(C)NC1CCO,-8.73,Low,47.5,True,No,1.5,56.5,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, primary_aliphatic_amine_on_reactive",True,Low,0,False,2,0
+572,CC1(N)CCC2CC(CO2)N2CC21,-6.6,Low,76.0,True,Yes,3.0,75.2,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+574,CCCCNC1=CCC(N2CC2)=C1,-5.48,Medium,85.5,True,Yes,3.5,83.5,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+575,CN(C=O)C=C1CNC2CCC12,-6.46,Low,76.0,True,Yes,3.0,71.9,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+577,NCCOC1CC1OC1=CC(N)C1,-7.54,Low,76.0,True,Yes,2.0,67.7,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+580,CNC(C#N)=CC1NNNC2CC12,-8.22,Low,57.0,True,No,2.0,62.0,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+582,CC1C2NC13COC21COC(C3)C1,-6.5,Low,76.0,True,Yes,3.0,86.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+583,C=C1COC(CNCC2CN=N2)C1,-6.51,Low,85.5,True,Yes,3.5,75.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+585,COC(C)C1CNN=C(C=CN)C1,-7.01,Low,76.0,True,Yes,2.5,70.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+587,CC1CCC(C2=CC3CC2NN3)C1,-5.9,Medium,85.5,True,Yes,3.0,84.5,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,1,0
+588,CCC12COC1CN=CCN2C,-6.1,Low,85.5,True,Yes,4.0,73.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+590,C=C(CC)C(C)CNC1=NOCC1,-5.75,Medium,85.5,True,Yes,3.5,81.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+592,C=C1CC2CCN3CC3(C2)C1=C,-5.05,High,85.5,True,Yes,4.0,87.0,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+593,C=NC1CCC(C)(C=O)C2CC1O2,-6.02,Low,85.5,True,Yes,4.0,81.7,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+594,C=C(C)NC(=N)N(O)C1(C)COC1,-7.27,Low,85.5,True,No,2.0,70.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+596,C#CC1CNNC=CC2CCN2C1,-6.78,Low,76.0,True,Yes,2.5,69.0,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+597,CNN1CC2CC3CC(N2)C3C1=O,-7.34,Low,66.5,True,Yes,2.5,73.6,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+598,C=CC1C=NC(C2NC2C)C(C)C1,-5.89,Medium,85.5,True,Yes,3.5,81.8,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+599,CC=CNC1CC=CNC1(N)CC,-6.72,Low,85.5,True,No,2.5,74.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+600,CC1COC(CN)C2CC2CCO1,-6.49,Low,85.5,True,Yes,3.5,75.5,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+603,CCC1(C)CCC=C1C(O)CCN,-6.13,Low,85.5,True,Yes,3.0,80.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+604,CC(=N)NC1CCOCC2OC12,-7.11,Low,76.0,True,Yes,2.5,70.4,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+605,C=C1CCNCC2CC3C(=CN1)C23,-6.07,Low,85.5,True,Yes,3.0,81.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+609,CC1=C(N(C)N)CN(C2CC2)C1=O,-6.9,Low,76.0,True,Yes,3.0,70.2,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+610,CCCn1cc2cc1C(=O)N(O)C2,-6.25,Low,85.5,True,Yes,3.5,78.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+612,C=CC1CN2OC3NC3C1C2CC,-6.34,Low,85.5,True,Yes,3.5,78.2,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+613,CC1COC2C=NNOC=CC=C12,-6.34,Low,85.5,True,Yes,3.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+614,CCCC1C(CO)C1C1C2C=NC21,-6.01,Low,85.5,True,Yes,3.5,82.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+615,C#CC1CNOCC2CC=C1C2=C,-5.86,Medium,85.5,True,Yes,3.5,79.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+616,CNC1(C=NC2CC2)CNCC1O,-7.78,Low,66.5,True,No,2.5,63.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+617,NNc1cnc(C2=CCC=C2)s1,-6.22,Low,85.5,True,Yes,3.0,82.9,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+618,CC(Oc1noo1)C1CC=COC1,-6.13,Low,85.5,True,Yes,4.0,81.6,Medium,Low,Medium,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+620,CCC1OC(=N)C(C#N)CCC1C,-5.88,Medium,85.5,True,Yes,3.5,84.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+621,CCCC12SC3CCC3C1C2N,-5.59,Medium,85.5,True,Yes,3.5,87.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+622,C=C1C2CC2CC(N)CN1C=NN,-7.32,Low,76.0,True,Yes,2.0,70.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+623,CNC1=CC(O)C2=C(C)C3OC3C12,-6.92,Low,76.0,True,Yes,2.5,73.9,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+625,C=C(C(N)=NN)C1C=CNOC1C,-7.87,Low,76.0,True,No,2.0,65.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+627,CC12CC1C=CC(N)=C2OC=O,-6.47,Low,85.5,True,Yes,3.5,76.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+628,CNCC1(C)C(C)C1(N)C(O)CN,-8.49,Low,57.0,True,No,2.0,58.3,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+629,CNC(=O)NC1C(C)N1C(C)=NN,-8.12,Low,66.5,True,No,2.0,61.0,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Medium,2,False,2,0
+630,COC=CC1C(O)CC2CCN21,-6.47,Low,76.0,True,Yes,3.0,72.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+631,COCC1C2=CCC(ON2)C1C=O,-6.79,Low,76.0,True,Yes,3.0,74.6,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+633,CC(C)N(C)C1=NC2(CC2C)NO1,-6.28,Low,85.5,True,Yes,3.5,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+634,CC1(O)CC1C1CC2CN(C2)N1,-6.85,Low,76.0,True,Yes,2.5,75.1,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+635,NC1CC12C=CCC(CC=O)CO2,-6.66,Low,85.5,True,Yes,3.5,74.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+636,CC(=O)c1sc(C)c2c1CC(C)=N2,-5.07,High,85.5,True,Yes,4.0,91.7,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+637,C=C1C(=N)NC2C3=CC3N(CC)C12,-6.66,Low,85.5,True,Yes,2.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+639,CCC12C(C)CC13CC(N)C2NO3,-6.66,Low,85.5,True,Yes,2.5,78.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+640,CC(O)C1NC1C(O)C1C=CN1C,-8.04,Low,66.5,True,No,2.0,61.4,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+641,C=CC(C)C1CC(O)CC2CC2N1,-6.17,Low,85.5,True,Yes,3.0,79.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+642,CNCCC(NO)(C(C)C)C(C)O,-7.46,Low,66.5,True,No,2.0,66.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+644,CCNC(C)C(NN1C=C1)C1CO1,-6.92,Low,76.0,True,Yes,2.5,70.0,Low,Low,Medium,Low,False,Medium,2,False,High,"epoxide, aziridine, hydrazine",True,Low,0,False,2,0
+645,C=C1C2CNC13C1CC2C3OC1=O,-6.72,Low,76.0,True,Yes,3.0,76.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+648,CCN1CC=C(C(C)(C=O)NN)O1,-7.59,Low,76.0,True,Yes,2.0,63.4,Low,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Low,0,False,2,0
+649,CCN(C=C1N=CC(C)=N1)NC=N,-6.91,Low,85.5,True,Yes,2.0,72.3,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+650,CCCC1NCN2C(O)C2C1C,-6.66,Low,76.0,True,Yes,2.5,72.1,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+652,C=C(C=N)CC(=NN)NC,-7.45,Low,76.0,True,No,2.0,63.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+653,Nn1cnc([SH](N)C(=O)C2CC2)c1,-7.97,Low,76.0,True,No,2.0,68.3,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+655,C=C(O)CC,-5.44,Medium,85.5,True,Yes,3.5,72.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+656,CN=C(C=N)N(C)C1(C)C=NC1=O,-7.24,Low,76.0,True,Yes,2.5,66.3,Low,Low,Medium,Low,False,Medium,2,False,High,beta_propiolactam,True,Low,0,False,2,0
+657,C=C1NC(CC)C2CCNC2C1C,-5.95,Medium,85.5,True,Yes,3.0,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+658,CCN(C)C(C=N)C1(CC)C=NN1,-6.77,Low,85.5,True,Yes,2.5,71.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+659,C=CC(C)(N)C(CCO)CCCO,-7.18,Low,85.5,True,No,2.0,68.7,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+660,CC1(CO)NC2CC2CCC2OC21,-6.88,Low,76.0,True,Yes,2.5,74.7,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+661,C=C1CC(C)(C)C(=O)C(N)=C1C,-5.9,Medium,85.5,True,Yes,3.5,79.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+662,CCC1CC2C(C)C(CO)C2N1,-6.29,Low,85.5,True,Yes,3.0,76.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+663,C=CCC=C(C(O)C#N)C(C)NC,-6.69,Low,85.5,True,Yes,2.5,71.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+665,O=C1NCN1C=CC1=C(O)CC=N1,-6.95,Low,85.5,True,Yes,2.0,75.0,Medium,Low,Medium,Low,False,Medium,2,False,High,beta_propiolactam,True,Medium,2,False,2,0
+666,CCC=CN(OCC)C(=O)C1CC1,-5.44,Medium,85.5,True,Yes,4.0,82.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+667,C=CC(C)(C)C1NCC2C(=N)CC21,-5.96,Medium,85.5,True,Yes,3.0,83.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+668,N#CC=CC1OC2C=C(NO)CC12,-6.96,Low,85.5,True,Yes,2.0,74.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+669,CC=NN1CCN(C(C)=N)CC1=O,-7.03,Low,76.0,True,Yes,3.0,67.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+670,NC(=O)C(O)=CC12CC1CC=CN2,-7.53,Low,76.0,True,No,2.0,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+671,CCC12C=CC3CC3(C1)N(OC)C2,-5.24,Medium,85.5,True,Yes,4.0,87.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+673,CC1CC2CN3CC2C(CO)(C3)O1,-6.65,Low,76.0,True,Yes,3.0,73.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+676,C=CNC1CC(C)=C2CNCC21C,-5.99,Medium,85.5,True,Yes,3.0,80.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+677,CC1(C)CCC(=O)N2NC(=N)NC21,-7.52,Low,76.0,True,No,2.0,69.7,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Medium,2,False,2,0
+679,CC#CC1CN(C(O)C2CC2=O)C1,-6.87,Low,76.0,True,Yes,3.0,68.5,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+680,NCC1=NC(C2CN2)C1C=CNN,-8.95,Low,47.5,True,No,1.5,57.1,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine, primary_aliphatic_amine_on_reactive",True,Low,0,False,2,0
+682,C=CCC#CC1=NCCC(=C)C=C1,-4.94,High,85.5,True,Yes,4.0,85.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+683,C=C1C2OC(C#N)C2C2OCC12C,-6.23,Low,85.5,True,Yes,4.0,79.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+684,CCC(O)C(N)C12C=CCOC1C2,-6.97,Low,76.0,True,Yes,2.5,72.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+685,CC1(CC2CN2)C2CC3(CC3)CC21,-5.42,Medium,85.5,True,Yes,3.5,91.9,High (>90%),Low,Medium,Medium,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+687,CC1(C)C2=CN(C=O)NC1CC2N,-7.23,Low,76.0,True,Yes,2.5,69.4,Low,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Medium,2,False,2,0
+688,C=C1CC2CC(CC(C)N1)C2C#N,-5.69,Medium,85.5,True,Yes,3.5,87.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+689,CC1CCC(=O)NC=C2C(=O)C=C21,-6.41,Low,85.5,True,Yes,3.5,76.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+690,CC1NC(C=O)CN2CNC(=O)C12,-8.12,Low,66.5,True,Yes,2.0,56.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+691,C=C1CCC(CN)=C1C(C=O)CC,-5.93,Medium,85.5,True,Yes,3.5,80.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Low,0,True,0,0
+693,COC12C(C)CC1NC2(C)C(=N)O,-7.14,Low,85.5,True,No,2.0,74.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+694,CCC(O)=CN(NC)C(=O)C1CN1,-7.76,Low,76.0,True,No,2.0,64.7,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine",True,Medium,2,False,2,0
+696,C=C(CO)C1CN(C2CC2)C(=O)N1,-7.09,Low,76.0,True,Yes,2.5,70.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+697,C=CC1CC(=C)C2C3C(C)C3ON12,-5.34,Medium,85.5,True,Yes,4.0,85.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+698,COC(C=O)C1(N)C2CC3NCC321,-7.87,Low,66.5,True,Yes,2.0,64.3,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+701,C=C1CCCN(CC#N)C(=O)CC1,-5.96,Medium,85.5,True,Yes,4.0,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+703,CCC1CC1C(C1C=N1)C1C2OC21,-5.66,Medium,85.5,True,Yes,4.0,86.8,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+704,C=CCC1CC1(CO)NC1(N)CC1,-7.2,Low,76.0,True,No,2.5,72.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+705,CC1(N)C2CCCC(C#N)C1CC2,-5.91,Medium,85.5,True,Yes,3.5,85.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+706,C=C(O)C1(C)CCC(=O)OCNN1,-7.46,Low,76.0,True,No,2.0,68.3,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+707,CCNC(=O)C=COC=CNC=O,-7.43,Low,76.0,True,Yes,2.0,62.7,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+708,CC12CC3COOC4(CCC4C1)C32,-5.25,Medium,85.5,True,Yes,4.0,91.7,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+711,C=CC12C(=CNC1CC=NN)C2C,-6.59,Low,85.5,True,Yes,2.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+713,Cc1[nH]ccc1C1=C2CCC1OC2,-5.42,Medium,85.5,True,Yes,3.5,89.5,Medium,Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+714,C=C(C1CO1)C1C2=CCC#CN=C21,-5.74,Medium,85.5,True,Yes,4.0,82.2,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+715,C=NC1C2CCN(O)C13CC3(C)C2,-6.07,Low,85.5,True,Yes,3.5,82.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+716,CC(=O)C(C)=C1CC(C#N)N2CC12,-6.25,Low,85.5,True,Yes,4.0,76.1,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+718,CCCC1(C)C(C)CC(CN)C1N,-6.27,Low,85.5,True,Yes,3.0,79.7,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+719,CCC1NC2CC(CO)C2CC1O,-7.24,Low,76.0,True,No,2.5,70.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+720,CCOOC=C1C=C1C(C)CC#N,-5.51,Medium,85.5,True,Yes,4.0,84.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+721,CN1CCC2C=CCCC(O)C21,-6.0,Medium,85.5,True,Yes,3.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+723,CC1CC2CCC3C4CN(OC23)C14,-5.39,Medium,85.5,True,Yes,4.0,91.1,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+724,CC1=C(O)C2(N)CSC=CC2C=C1,-6.1,Low,85.5,True,Yes,3.0,84.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+725,C#CC12CC(=N)NNCCCC1N2,-7.89,Low,66.5,True,No,2.0,66.5,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine",True,Low,0,False,2,0
+726,CCC(NNN)C(C=O)OC(C)C,-7.8,Low,76.0,True,No,2.0,61.7,Low,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Low,0,False,2,0
+727,C=C1C=CC2CC(O)C2C1NN=O,-6.89,Low,85.5,True,Yes,2.0,75.2,Medium,Low,Medium,Low,False,Medium,2,False,High,nitrosamine,True,Low,0,False,2,0
+729,NC1CC(N)C1N1CCC2C=C21,-7.31,Low,76.0,True,Yes,2.5,69.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+730,N=CN1CC(O)C2C(CO)C=CC21,-7.79,Low,66.5,True,No,2.0,65.4,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+731,OCC12CC1C1(CO)C(O)C1CN2,-8.59,Low,57.0,True,No,2.0,60.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+734,C=CC1C2=NN(C)N(C)C2CN1C,-6.37,Low,76.0,True,Yes,4.0,69.6,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+735,CCCC1CN(C=N)N=CC=C1C,-5.65,Medium,85.5,True,Yes,3.5,83.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+736,C=C(CO)C1(CCN)CNC2CC21,-7.44,Low,76.0,True,No,2.5,68.6,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+737,CC12OC1CC1C=NOC3C=C2C13,-5.99,Medium,85.5,True,Yes,4.0,83.8,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+738,C1OOC2CC3(CC12)CC3C1CN1,-6.45,Low,85.5,True,Yes,3.5,80.9,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+741,N=C1C=CNC2C=C1C=C2CCO,-6.95,Low,85.5,True,No,2.5,75.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+742,COC1(C)CCN(C)C1(C)C(N)=S,-6.45,Low,85.5,True,Yes,3.5,72.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+745,C1=CC2(C=C3NCCCC3=C1)CC2,-5.09,High,85.5,True,Yes,3.5,91.4,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+746,C=C(S)C(=O)c1c(C)cn2c1CC2,-5.57,Medium,85.5,True,Yes,3.5,84.7,Medium,Low,Medium,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+747,COC1=C2C=C1C1NN2COC1C,-6.52,Low,76.0,True,Yes,3.0,78.2,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+748,C=C1CCC23C=C(C=C1[SH](C)C2)C3,-4.64,High,85.5,True,Yes,3.5,99.0,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+749,C=CC1C=CC(N)C=NN1C1CC1,-6.36,Low,85.5,True,Yes,3.5,76.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+751,C=C1CC(C)(C2CC2(C)N)NC1=C,-6.13,Low,85.5,True,Yes,3.0,81.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+752,C=C(C=O)NC(CO)C(=O)COC,-8.06,Low,66.5,True,Yes,2.0,55.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+754,NC1=CC2=NC=CC#CCC1NN2,-7.6,Low,76.0,True,No,2.0,69.7,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+756,C=C1C2CC(=CON2)C1(C)C=N,-6.27,Low,85.5,True,Yes,3.0,79.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+758,CC(O)C1C(N)CC1C1C=CN1,-7.42,Low,76.0,True,No,2.5,68.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+759,CNCC1CNC1C1=C(C)CC1=O,-6.92,Low,76.0,True,Yes,2.5,70.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+761,C=C1NC(C23CCN(C2)C3=O)=CS1,-6.28,Low,85.5,True,Yes,3.5,82.4,Medium,Low,Medium,Low,False,Medium,2,False,High,beta_propiolactam,True,Medium,2,False,2,0
+764,CC=C(C)C1(C(C)=CN)CON1,-6.47,Low,85.5,True,Yes,3.0,74.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+765,C=CN1CCNC2CNCCC21C,-6.68,Low,76.0,True,Yes,2.5,70.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+766,CN1CC2C(=NCC2N)C=CC1=O,-7.36,Low,66.5,True,Yes,3.0,65.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+767,CC1CNN=CC2(CO)C=CC1C2,-6.63,Low,85.5,True,Yes,2.5,75.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+768,C=C1C(C)=CC2C3CCC3C2C1O,-5.41,Medium,85.5,True,Yes,3.5,88.5,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+769,OOCC1C2C3N1C1C=NCC23C1,-6.87,Low,76.0,True,Yes,3.0,75.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+770,C=C(C)C1OC1C1=CC2C3CN1C23,-5.68,Medium,85.5,True,Yes,4.0,84.2,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+772,CNC1(C)CCC2(CO2)NC(=O)C1,-7.16,Low,76.0,True,Yes,2.5,69.6,Low,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Medium,2,False,2,0
+773,CC1CC2CC(C2)CC2(CC2O)N1,-6.18,Low,85.5,True,Yes,3.0,85.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+774,C=COC1(CC)C(C)COC2CC21,-5.15,High,85.5,True,Yes,4.0,87.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+775,C=CNCC1CCNC1C(C)N=C,-6.5,Low,85.5,True,Yes,2.5,72.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+776,C=CC(O)C1C2=CCCCN=C1N2,-6.59,Low,85.5,True,Yes,2.5,78.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+777,CNCC=CC1C2CN1CC2CO,-7.04,Low,76.0,True,Yes,2.5,70.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+780,N=C1NC2CON3N=C(CC23)O1,-7.73,Low,66.5,True,Yes,2.0,66.7,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+781,C=C1C(=O)C12NC(C)C(C)C2(C)C,-5.87,Medium,85.5,True,Yes,3.5,81.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+783,CCOC(=N)OC1=CNNC2CC12,-7.34,Low,76.0,True,No,2.0,72.0,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+784,C=C(CN)C(=O)C1C(=C)C(=N)C1O,-7.98,Low,76.0,True,No,2.0,63.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+785,CC1NC1(C)C1CC1C1(O)COC1,-7.05,Low,76.0,True,Yes,2.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+786,C1=C2CCN=C3CC23N(C2CC2)N1,-6.17,Low,85.5,True,Yes,3.5,81.8,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+787,C=CC1CN1C1C=CNOC1C,-6.18,Low,85.5,True,Yes,3.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+789,CNC(C)=CC1CC2=C(NC2)N1C,-6.43,Low,85.5,True,Yes,2.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+790,CC1CC(=O)N2CC=CCCC2C1,-5.36,Medium,85.5,True,Yes,4.0,84.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+791,C=CCC1(N)NCC(C)(C(=C)C)O1,-6.49,Low,85.5,True,Yes,3.0,75.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+792,OC1CCC2(C1)OC=CC1OC12,-6.49,Low,85.5,True,Yes,3.5,76.7,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,2,0
+793,CC1C=CON(C2CC2C)C1C,-5.1,High,85.5,True,Yes,4.0,85.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+795,C=C1CC2(C(=O)C(=C)N)CC2NN1,-7.6,Low,76.0,True,No,2.0,68.1,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+799,CCC1C(=O)C2CC2N2CC1C2,-5.84,Medium,85.5,True,Yes,4.0,82.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+801,CCC1(C)C(N2CC2)CC2CON21,-5.85,Medium,85.5,True,Yes,4.0,79.1,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+802,CCCOC1C(CO)C1(O)N1CC1,-7.45,Low,66.5,True,Yes,2.5,65.3,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+804,CCC1(O)C2COC1CC(CO)C2,-6.83,Low,85.5,True,Yes,2.5,73.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+806,C=CN=C(CON)C1CCC2OC21,-6.78,Low,85.5,True,Yes,3.0,74.4,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+807,C=C1C(C)CON(C=N)C1C(C)C,-5.71,Medium,85.5,True,Yes,3.5,82.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+808,C=C1C(=O)C(C)=CCCON=C1C,-5.69,Medium,85.5,True,Yes,4.0,80.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+809,CCC12CCNC1(CNC)CCO2,-6.6,Low,85.5,True,Yes,2.5,73.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+810,CC(NCN)C1(N)CC(CO)CO1,-8.79,Low,47.5,True,No,1.5,56.0,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+811,CC(C=C1CC2CC12)NC1=CN=C1,-5.61,Medium,85.5,True,Yes,3.5,86.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+812,CC=CC(NC=N)C1=COC(N)C1,-7.2,Low,85.5,True,No,2.0,72.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+813,C=C1C=C2C=C(C=NO)C(CN1)C2,-6.28,Low,85.5,True,Yes,3.0,80.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+814,COC12C3=NC3C3OOC1(C)C32C,-6.49,Low,76.0,True,Yes,4.0,78.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+815,C=C1CC(C)C=C(C=N)N1C1=CO1,-5.67,Medium,85.5,True,Yes,3.5,86.1,Medium,Low,Medium,Medium,False,Medium,2,False,High,epoxide,True,Low,0,False,1,0
+816,CN=CN1C(=N)ONC1C1=NS1=N,-8.28,Low,57.0,True,No,1.5,65.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+817,CC=C1C(=CCN)C(NC)CC1O,-7.29,Low,76.0,True,No,2.5,67.9,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+819,CCOOC(C=CC(C)=O)C1CC1,-5.65,Medium,85.5,True,Yes,4.0,80.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+820,CCCC1NCNC1C(C)=O,-6.75,Low,76.0,True,Yes,2.5,68.1,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+824,C=CC1C2CC1C(C)(C1CO1)O2,-5.64,Medium,85.5,True,Yes,4.0,85.6,Medium,Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+825,CC1C(C2C(C)N2NO)=C2CCC21,-6.22,Low,85.5,True,Yes,3.0,82.4,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine",True,Low,0,False,2,0
+828,CCC1CN(C=N)c2cc(N)sc21,-6.06,Low,85.5,True,Yes,3.0,86.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,False,1,0
+830,O,-6.44,Low,66.5,True,Yes,3.5,54.2,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+831,CC1CC12CCCC2O,-5.55,Medium,85.5,True,Yes,3.5,80.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+833,CC,-5.08,High,85.5,True,Yes,4.0,68.3,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+834,C=NC=C(CN)C(C)=CCC,-5.74,Medium,85.5,True,Yes,3.5,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+835,CC1CCC(C2=CC(C=O)C2=O)C1,-5.67,Medium,85.5,True,Yes,4.0,82.7,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+838,CC1(C)CCC2(C)C=CONC12C,-5.2,Medium,85.5,True,Yes,3.5,89.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+841,CC1CC#CC1C=CC1=COCO1,-5.28,Medium,85.5,True,Yes,4.0,84.9,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+843,COC(C)C1C(O)C2CC2N1C=O,-7.15,Low,76.0,True,Yes,3.0,66.8,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+844,CC1(CO)C2OC3CC2N3C1C=N,-7.29,Low,76.0,True,Yes,2.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+845,C=C1N=C(OCC)CNCC1C#N,-6.71,Low,85.5,True,Yes,3.5,71.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+846,C=CC1(C=C)OC2=CN3CC2C1C3,-5.45,Medium,85.5,True,Yes,4.0,84.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+847,CCC(C)C(NC)C1CC(=O)C1O,-6.81,Low,85.5,True,Yes,2.5,71.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+848,CC1C2CC3CC(=O)NOC1C2C3,-6.22,Low,85.5,True,Yes,3.5,80.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+849,CC1NC2CCC3CCC1(C)C3C2,-5.09,High,85.5,True,Yes,3.5,91.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+850,CC1=CC2(C)C(C1)NCOC2(O)O,-7.47,Low,76.0,True,No,2.0,69.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+853,CC=CC1(C)CC(C)(CN)CN1O,-6.4,Low,85.5,True,Yes,3.0,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+854,CC(=O)C1CC2C(N=CC#N)C12O,-7.33,Low,76.0,True,Yes,2.5,69.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+855,CC1CNCN(C2C3NC32)C2CC12,-7.1,Low,76.0,True,Yes,2.5,72.6,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+856,OC1CC2CCC3NOC=CC1C23,-6.56,Low,85.5,True,Yes,2.5,78.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+857,N#CC12CNN1CC(C1CNC1)C2,-7.45,Low,66.5,True,Yes,2.5,67.4,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+858,CNc1ccc(C(CO)=NN)cn1,-7.85,Low,76.0,True,No,2.0,64.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+860,CCC12CCC3C(CC=O)=NC31O2,-6.01,Low,85.5,True,Yes,4.0,82.4,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, aldehyde",True,Low,0,False,2,0
+861,CCC1C(=NC)NNC2CNCC21,-7.36,Low,76.0,True,No,2.5,67.7,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+866,OC1=C2C=NCC1C=C2C1CCN1,-6.6,Low,85.5,True,Yes,2.5,78.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+867,COCC1C2CCC3CC3N1C2C,-5.48,Medium,85.5,True,Yes,4.0,86.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+869,OCC1=NOC2C1CCC1C(O)C12,-7.41,Low,76.0,True,Yes,2.0,70.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+872,C=CC1C2COC1(C)C21COC1O,-6.51,Low,85.5,True,Yes,3.5,79.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,False,1,0
+874,CC1=CC2OCC(C)(C)C1CC2O,-5.77,Medium,85.5,True,Yes,3.5,85.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+875,C=CC12CCOC3CC1(NC)CC32,-5.84,Medium,85.5,True,Yes,3.5,85.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+876,CCOC=CC1C2CC2C1(N)CN,-7.04,Low,76.0,True,Yes,2.0,73.1,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+878,CC1NCCCC23C(CO)CC2C13,-6.33,Low,85.5,True,Yes,3.0,80.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+879,CCC(=NC)C1CC12CN(C=N)C2,-6.08,Low,85.5,True,Yes,3.5,80.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+880,C=CC=CC1C2CC(CC=O)NC12,-5.97,Medium,85.5,True,Yes,3.5,79.3,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,True,0,0
+881,C=CCC=CC1CC(C(O)C#N)N1,-6.81,Low,85.5,True,Yes,2.5,72.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+882,C#CC1(C)C=CCC(C=C)SC1,-4.6,High,85.5,True,Yes,4.0,88.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+883,OC1CC2C3CC2C(C1)N1C=CC31,-6.05,Low,85.5,True,Yes,3.5,82.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+885,C#CC1=NCC2CC23OCOC3C1,-6.2,Low,85.5,True,Yes,4.0,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+886,C=CC1(C=C(N)O)C2C=CNOC21,-7.22,Low,85.5,True,No,2.0,73.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+888,CC12COC(=CN1)CCC1CCC12,-5.49,Medium,85.5,True,Yes,3.5,90.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+889,C=CC1(C2CO2)C(N)C=CNN1C,-7.35,Low,76.0,True,Yes,2.5,66.6,Low,Low,Medium,Low,False,Medium,2,False,High,"epoxide, hydrazine",True,Low,0,False,2,0
+890,C=CC(C)C1(C)CCCC=CN1,-4.9,High,85.5,True,Yes,3.5,87.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+891,C=CC1NC2CC2C(C)(C)OC1=O,-6.34,Low,85.5,True,Yes,3.5,76.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+893,CNCC1CC(C)C2COC(O)C12,-6.76,Low,76.0,True,Yes,2.5,73.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+895,CC1NC2CC(O)C=C1C1C=C2O1,-6.8,Low,76.0,True,Yes,2.5,78.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+898,C=C1N2C3=CC1(C)C=NCCC32,-5.43,Medium,85.5,True,Yes,4.0,86.9,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+900,N#CCC12CC(C=N1)N(C=N)C2=O,-7.42,Low,76.0,True,Yes,2.5,69.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+901,COCC1NC2C1CC(C)C2ON,-7.26,Low,76.0,True,Yes,2.5,68.9,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+902,CCNC(=O)C(CSCN)C1CO1,-7.53,Low,76.0,True,Yes,2.0,65.5,Low,Low,Medium,Low,False,Medium,2,False,High,"epoxide, primary_aliphatic_amine_on_reactive",True,Medium,2,False,2,0
+903,CN=C1OCOC=NC(C=O)=C1C,-6.69,Low,85.5,True,Yes,3.5,70.5,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+905,CC1C2CC3C2C2(C#N)OC1(C)C32,-5.74,Medium,85.5,True,Yes,4.0,93.3,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+907,O=CC1NN1CC1CC1C1(O)CC1,-7.53,Low,66.5,True,Yes,2.0,68.8,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine, aldehyde",True,Low,0,False,2,0
+909,C=C1CNN(C2=CCCCC2O)C1,-6.48,Low,85.5,True,Yes,2.5,75.5,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+910,CC1(C(=CSC=O)CC2CN2)CC1,-5.85,Medium,85.5,True,Yes,3.5,84.6,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, aldehyde",True,Low,0,False,1,0
+911,C=NCC1C2(C)CNC2C1(C)OC,-6.35,Low,85.5,True,Yes,3.5,74.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+912,C=CC12CC(CO1)C(=O)CCNO2,-6.71,Low,76.0,True,Yes,3.0,72.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+913,CNC1CC(O)CC=CC1(O)CN,-8.35,Low,57.0,True,No,2.0,59.0,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,False,1,0
+914,C#CC(N)=C1CC2C(=C=C)CC2N1,-6.45,Low,85.5,True,Yes,2.5,76.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+915,COCC1NC2C=CC2C1OC=O,-7.06,Low,76.0,True,Yes,3.0,67.4,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+918,C=C1CCNC2=CC3C=C(O)C2C13,-5.94,Medium,85.5,True,Yes,3.0,85.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+920,CC(C)NC(C=CN)C1(C)CC1N,-7.18,Low,85.5,True,No,2.0,70.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+922,C1#CC2CN3CC(NCCCN1)C23,-7.13,Low,66.5,True,Yes,2.5,66.6,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+923,CC=CN(NC(C)CO)C(=N)NC,-7.8,Low,66.5,True,No,2.0,62.7,Low,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0
+924,CC1(C(=O)NC=O)COC1CCO,-7.97,Low,66.5,True,Yes,2.0,59.6,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,False,1,0
+927,C=CC1CC(C)=CN(C)C2CC12N,-5.87,Medium,85.5,True,Yes,3.5,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+928,OC=CC12CN1N1C3=C2CC1CC3,-5.99,Medium,85.5,True,Yes,3.5,84.2,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine",True,Low,0,False,1,0
+930,CC1CC2NC23COCC1C1CC13,-6.15,Low,85.5,True,Yes,3.5,83.2,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+931,CNCC1CC(C(=O)O)C1C1CC1,-6.61,Low,85.5,True,Yes,2.5,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+932,CC1CC(CN)(CO)C1C1NC1=O,-8.24,Low,66.5,True,No,2.0,62.8,Low,Low,Medium,Low,False,Medium,2,False,High,"aziridine, primary_aliphatic_amine_on_reactive",True,Medium,2,False,2,0
+934,CC1=CC=CC2(CCN=N1)CC2N,-5.93,Medium,85.5,True,Yes,3.5,84.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+936,CC1C(C(N)C2=NNCC2)C1(C)N,-7.82,Low,76.0,True,No,2.0,67.0,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+938,CC12C=CC(=C1N)C1C=C2CCO1,-5.95,Medium,85.5,True,Yes,3.5,83.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+939,CC12C=NC1NCC13CC1CC3C2,-5.83,Medium,85.5,True,Yes,3.5,86.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+941,C#CC1C(=C)C(C)(C(C)CO)C1C,-5.45,Medium,85.5,True,Yes,3.5,82.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+942,CCC1N(C=O)C1(C)C(C)CCO,-6.3,Low,85.5,True,Yes,3.5,74.3,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, aldehyde",True,Medium,2,False,2,0
+943,CNC1C2COC1C(CCC#N)C2,-6.41,Low,85.5,True,Yes,3.5,76.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+945,CC1CC(C)(NO)CCC1C(=O)S,-6.49,Low,85.5,True,No,3.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+946,CCC1=CC2CC1C(N)C2C(N)=O,-7.18,Low,76.0,True,Yes,2.0,72.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+949,C=C(C)CC(ON)C(NC)C(C)C,-6.34,Low,85.5,True,Yes,3.0,74.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+950,CNC(=N)C12OC1CCCC2=O,-7.25,Low,76.0,True,Yes,2.0,69.9,Low,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+952,C=C1CC1S(=C)C1OC1C(=N)NN,-7.57,Low,76.0,True,No,2.0,71.3,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, hydrazine",True,Low,0,False,2,0
+953,CCC(C)SC,-4.74,High,85.5,True,Yes,4.0,78.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+954,C=CC(C)NC1CCN(CC)C1C,-5.61,Medium,85.5,True,Yes,3.5,78.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+955,C=C1COC(=O)C2C1C2N1C=NC1,-6.66,Low,76.0,True,Yes,4.0,72.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+956,CC1C2CC(O2)C2CC(C2)C2OC12,-5.57,Medium,85.5,True,Yes,4.0,93.5,High (>90%),Low,Low,Low,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+957,CC(=NC(CO)C1CN1)C1C=CN1,-7.86,Low,66.5,True,No,2.0,64.1,Low,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,2,0
+959,NC1C2C=CCCC3C(NOC2)C13,-6.84,Low,76.0,True,Yes,2.5,75.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+961,CC1C2CC3CC2C1N1CCC31,-5.17,Medium,85.5,True,Yes,4.0,88.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+963,CC(O)C1C2NC3CCC(OC3)C21,-6.91,Low,76.0,True,Yes,2.5,76.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+964,CC1CC2CCCC2C2OC2C1C,-4.81,High,85.5,True,Yes,4.0,94.0,High (>90%),Low,Low,Medium,False,Low,0,False,High,epoxide,True,Low,0,False,1,0
+965,CC1(O)C2CN(CO)C1(C)C2C=O,-7.66,Low,66.5,True,Yes,2.0,66.8,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,False,1,0
+966,Nc1c2oc(S)c1C=CN1NC1C2,-7.09,Low,85.5,True,No,2.0,79.1,Medium,Low,Medium,Low,False,Medium,2,False,High,"aziridine, hydrazine",True,Low,0,False,2,0
+967,CC1CC1CC1CN1,-5.81,Medium,85.5,True,Yes,3.5,75.8,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+968,CC12C=C3C(C1)C1CNC(N2)C3C1,-6.26,Low,85.5,True,Yes,2.5,82.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+969,CC1CNOC2(CN3CC4C3C42)N1,-7.32,Low,66.5,True,Yes,2.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+970,C1NC2CNC2C2NCC3CC1C32,-7.45,Low,66.5,True,No,2.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+971,CCC(C)C1NC(N)C1C1CC1O,-7.23,Low,76.0,True,No,2.5,71.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+972,C=C1C2C3C(C)C3C13CC1C3=NN12,-5.63,Medium,85.5,True,Yes,4.0,87.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+973,C=CC1ON2C3CN(C3)C3=C1C2C3,-6.01,Low,85.5,True,Yes,4.0,88.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+974,N=CN1CC=C2N=C2CCNC=N1,-7.2,Low,76.0,True,Yes,2.0,70.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+975,C=CC1CCC2(O)CCOCC12C,-5.77,Medium,85.5,True,Yes,3.5,82.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+976,CC1CC2(C3CO3)ONCN1C2C,-6.71,Low,76.0,True,Yes,3.0,73.4,Medium,Low,Medium,Low,False,Medium,2,False,High,epoxide,True,Low,0,False,2,0
+977,C=CC=C(C1=COC=CN1)C1CC1,-5.27,Medium,85.5,True,Yes,3.5,87.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+979,C=C1NC2C3CC1(N(C)CC)CC32,-5.81,Medium,85.5,True,Yes,3.5,84.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+981,CN1C=CCC2(CN2)C1C1CCC1,-5.89,Medium,85.5,True,Yes,3.5,82.7,Medium,Low,Medium,Low,False,Medium,2,False,High,aziridine,True,Low,0,False,1,0
+982,CCC1=CC2NNCC2C=C1C=O,-6.67,Low,85.5,True,Yes,2.5,73.7,Medium,Low,Medium,Low,False,Medium,2,False,High,"hydrazine, aldehyde",True,Low,0,False,2,0
+984,CC1C2C(O)C(=O)NCC(C)(C)C12,-6.9,Low,76.0,True,Yes,2.5,72.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,False,1,0
+985,CC1C2CC3CNOC4C1NC2C34,-6.77,Low,76.0,True,Yes,2.5,76.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+986,CCC12C(O)CC1(C=O)C2C1OO1,-7.01,Low,76.0,True,Yes,2.5,74.6,Medium,Low,Low,Low,False,Low,0,False,High,"epoxide, aldehyde",True,Low,0,False,2,0
+988,C#CCC1CC2=NNSCC1N2C,-6.2,Low,85.5,True,Yes,3.5,76.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+990,CCC1OCCCC12C=COC2,-5.23,Medium,85.5,True,Yes,4.0,85.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+991,CC12CC13OCC3C1NC1C1OC12,-6.89,Low,76.0,True,Yes,3.0,77.9,Medium,Low,Medium,Low,False,Medium,2,False,High,"epoxide, aziridine",True,Low,0,False,2,0
+992,CC1=CC=C2C1C2C(=CO)N(C)O,-6.07,Low,85.5,True,Yes,3.0,83.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+993,CC1(CC(O)C2C=CO2)C=CC1,-5.78,Medium,85.5,True,Yes,3.5,81.4,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+995,CCC1=CC2NC(CO)C1C2(C)C,-6.17,Low,85.5,True,Yes,3.0,79.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+998,CN1CCCC(C2=C[SH]=NN=C2)C1,-6.06,Low,85.5,True,Yes,3.5,79.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,False,1,0
+999,ON1CCC2=C1CCNNCC=C2,-7.01,Low,76.0,True,No,2.5,72.5,Medium,Low,Medium,Low,False,Medium,2,False,High,hydrazine,True,Low,0,False,2,0

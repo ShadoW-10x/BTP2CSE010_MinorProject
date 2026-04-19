@@ -1,0 +1,15 @@
+{
+  "total_analyzed": 14,
+  "unique_scaffolds": 4,
+  "shortlist_size": 14,
+  "best_composite_score": 36.2,
+  "best_affinity": -6.85,
+  "covalent_warhead_molecules": 0,
+  "top5_names": [
+    "mol_026",
+    "mol_020",
+    "mol_016",
+    "mol_019",
+    "mol_027"
+  ]
+}

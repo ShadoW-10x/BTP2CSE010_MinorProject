@@ -1,0 +1,24 @@
+2026-04-15 13:36:22,960 [PHASE1] Loading molecules from: input/generated_molecules.smi
+2026-04-15 13:36:22,962 [PHASE1] Total input molecules: 30
+2026-04-15 13:36:23,096 [PHASE1] ==================================================
+2026-04-15 13:36:23,096 [PHASE1]   Total input      : 30
+2026-04-15 13:36:23,096 [PHASE1]   Invalid SMILES   : 1
+2026-04-15 13:36:23,097 [PHASE1]   Duplicates       : 0
+2026-04-15 13:36:23,097 [PHASE1]   Ro5 failed       : 0
+2026-04-15 13:36:23,097 [PHASE1]   Veber failed     : 0
+2026-04-15 13:36:23,097 [PHASE1]   PAINS flagged    : 2
+2026-04-15 13:36:23,097 [PHASE1]   ✅ PASSED        : 27 (90.0%)
+2026-04-15 13:36:23,097 [PHASE1]   Output saved to  : output/phase1_filtered/
+2026-04-15 13:36:23,097 [PHASE1] ==================================================
+2026-04-19 03:33:42,397 [PHASE1] Loading molecules from: input/generated_moleculed.smi
+2026-04-19 03:34:36,544 [PHASE1] Loading molecules from: input/generated_molecules.smi
+2026-04-19 03:34:36,556 [PHASE1] Total input molecules: 1001
+2026-04-19 03:34:37,763 [PHASE1] ==================================================
+2026-04-19 03:34:37,763 [PHASE1]   Total input      : 1001
+2026-04-19 03:34:37,763 [PHASE1]   Invalid SMILES   : 9
+2026-04-19 03:34:37,763 [PHASE1]   Duplicates       : 258
+2026-04-19 03:34:37,764 [PHASE1]   Ro5 failed       : 0
+2026-04-19 03:34:37,764 [PHASE1]   Veber failed     : 0
+2026-04-19 03:34:37,764 [PHASE1]   PAINS flagged    : 12
+2026-04-19 03:34:37,787 [PHASE1]   Output saved to  : output/phase1_filtered/
+2026-04-19 03:34:37,787 [PHASE1] ==================================================

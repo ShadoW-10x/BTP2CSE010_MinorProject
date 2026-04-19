@@ -1,0 +1,10 @@
+{
+  "total_input": 1001,
+  "invalid_smiles": 9,
+  "duplicates_removed": 258,
+  "ro5_failed": 0,
+  "veber_failed": 0,
+  "pains_flagged": 12,
+  "passed": 722,
+  "pass_rate_pct": 72.1
+}

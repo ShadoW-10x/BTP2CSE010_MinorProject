@@ -1,0 +1,206 @@
+name,smiles,caco2_logpapp,caco2_level,oral_bioavailability_pct,oral_bioavailability_pass,bbb_penetration,cns_mpo_score,ppb_pct,ppb_flag,cyp3a4_inhibition,cyp2d6_inhibition,cyp2c9_inhibition,cyp_concern,herg_risk,herg_score,herg_flag,ames_risk,ames_alerts,ames_flag,hepatotoxicity_risk,dili_score,admet_pass,admet_flags_failed,admet_warnings
+0,[Xe],-5.89,Medium,76.0,True,Yes,3.5,62.6,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+3,CC1CC(C)N2CC3COC(=C12)O3,-5.71,Medium,85.5,True,Yes,4.0,82.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+11,CC1CCC2CCC2C2COC1C2,-4.76,High,85.5,True,Yes,4.0,94.0,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+14,C=C1CCCC2C=CN=CN1C2C,-4.99,High,85.5,True,Yes,4.0,88.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+22,CC(C)C,-4.84,High,85.5,True,Yes,4.0,73.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+24,CC1CCCC2C(O)C2C1C,-5.39,Medium,85.5,True,Yes,3.5,84.5,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+25,C,-5.23,Medium,85.5,True,Yes,4.0,65.1,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+33,C#CC=CC1C2CC3OOC2(C)C31,-5.54,Medium,85.5,True,Yes,4.0,87.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+37,C1=C2C3C4CC5CC6=NN5C6C14C23,-5.74,Medium,85.5,True,Yes,4.0,91.9,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+38,CCC(C)CC,-4.54,High,85.5,True,Yes,4.0,80.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+39,CCC(C)C(C)C=O,-5.16,Medium,85.5,True,Yes,4.0,76.3,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+41,CC1CC12C1=CC3CCN1CCC32,-4.95,High,85.5,True,Yes,4.0,92.4,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+47,CCCC,-4.77,High,85.5,True,Yes,4.0,74.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+48,CCC(N)CC,-5.73,Medium,85.5,True,Yes,3.5,70.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+49,CC1(C)C2C=CC2C1SC1CC1,-4.49,High,85.5,True,Yes,4.0,95.8,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+50,CCC1CCOC1C=CN(C)C=O,-5.79,Medium,85.5,True,Yes,4.0,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+53,C=C1C=CC(C=NC(=N)COC)=C1,-5.99,Medium,85.5,True,Yes,3.5,79.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+57,CCC1CN2C=C(C)C1CCC2,-4.72,High,85.5,True,Yes,4.0,92.1,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+59,CCC,-4.92,High,85.5,True,Yes,4.0,71.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+60,CCOC(C)C,-5.19,Medium,85.5,True,Yes,4.0,72.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+62,CCC(C)(C)CN,-5.65,Medium,85.5,True,Yes,3.5,72.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+65,C=C(NO)C1CCCC1,-5.83,Medium,85.5,True,Yes,3.0,78.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+66,C=C(O)C(C)C,-5.35,Medium,85.5,True,Yes,3.5,74.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+67,CC1CCCC2C(C)C12C,-4.38,High,85.5,True,Yes,4.0,91.9,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+74,CCC(C)(C)NC=O,-5.97,Medium,85.5,True,Yes,3.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+75,CCN(C)C(C)C,-5.18,Medium,85.5,True,Yes,4.0,72.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+76,CC=CSNC(CC)C(C)N,-5.95,Medium,85.5,True,Yes,3.0,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+77,CCC(C)CN,-5.81,Medium,85.5,True,Yes,3.5,69.2,Low,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+78,C=C(C)C(=CC=N)OC,-5.65,Medium,85.5,True,Yes,3.5,75.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+83,CNC#CC(C)=CC1=C(C)C=CC1,-5.16,Medium,85.5,True,Yes,3.5,84.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+86,CNC1C(C)C(C)C1C,-5.46,Medium,85.5,True,Yes,3.5,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+89,C=CC(C)(C)C(C)C,-4.41,High,85.5,True,Yes,4.0,83.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+90,CCN(C)C(C)(C)C,-5.03,High,85.5,True,Yes,4.0,75.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+91,CCC(C)CO,-5.71,Medium,85.5,True,Yes,3.5,69.4,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+101,CCOC1C=CC(O)C1=C(C)CC,-5.61,Medium,85.5,True,Yes,3.5,82.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+106,C=C(OO)C(C)(CC)CC,-5.12,High,85.5,True,Yes,3.5,84.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+107,CC1CCCC1O,-5.67,Medium,85.5,True,Yes,3.5,73.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+108,CCC(C)(C)CO,-5.55,Medium,85.5,True,Yes,3.5,72.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+109,CC1CCC1C,-4.73,High,85.5,True,Yes,4.0,80.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+110,CC1CC1(C)CO,-5.74,Medium,85.5,True,Yes,3.5,72.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+119,CC1(C)OCNC2C(C3CS3)C21,-5.99,Medium,85.5,True,Yes,3.5,80.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+134,CC1C=C(O)CC1,-5.32,Medium,85.5,True,Yes,3.5,78.9,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+135,CCCCC(C)O,-5.48,Medium,85.5,True,Yes,3.5,73.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+136,CC=C(CC)C(=CC)ONC,-5.24,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+137,CCSC=NNC(CC)CC,-5.31,Medium,85.5,True,Yes,3.5,81.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+139,CC=CN(CC)C(C)=N,-5.52,Medium,85.5,True,Yes,3.5,76.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+149,C#CC(=C)C(CCC)C1CC(N)C1,-5.41,Medium,85.5,True,Yes,3.5,84.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+150,C=CC1C(C)C12CCCN2,-5.46,Medium,85.5,True,Yes,3.5,80.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+167,CCCn1cc(N)c(C)c1C,-5.52,Medium,85.5,True,Yes,3.5,81.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+168,CCC(O)CC,-5.63,Medium,85.5,True,Yes,3.5,70.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+169,CCC(C)C(C)C,-4.46,High,85.5,True,Yes,4.0,82.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+171,CCCOCC(C)CC,-4.8,High,85.5,True,Yes,4.0,81.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+177,Cc1cscc1OC1COC(=O)C1,-5.75,Medium,85.5,True,Yes,4.0,83.1,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+185,C=C(C)C1=CCC(=C)C(CO)C1,-5.22,Medium,85.5,True,Yes,3.5,84.6,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+188,CC1C=CC(C)(C)N(C=O)C1C,-5.4,Medium,85.5,True,Yes,4.0,80.0,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+189,C=C(CC)N(C)c1cc1=NC=O,-5.99,Medium,85.5,True,Yes,4.0,73.6,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,True,0,0
+190,CCOC1=CC(C)C=C(N)C1,-5.74,Medium,85.5,True,Yes,3.5,79.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+198,C=CC1(C(=C)C)C=CN1,-5.39,Medium,85.5,True,Yes,3.5,77.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+200,C=CCC=CNC1=CCCCC=C1,-4.71,High,85.5,True,Yes,3.5,91.2,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+202,C=CC(=C)CCN(C)C1CC1NC,-5.71,Medium,85.5,True,Yes,3.5,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+204,C=C(OCCCCC=O)C1CCO1,-5.75,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+205,C=C1C=CC2(C)COC(=O)N2C1,-5.78,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+211,C=C(C)C1OC2CN=CCC13CC23,-5.45,Medium,85.5,True,Yes,4.0,86.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+213,N=C1CC2OC3CCC4CC4(C1)C32,-5.69,Medium,85.5,True,Yes,3.5,90.4,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+214,CC=C(CN)C1=COCC1=CC,-5.8,Medium,85.5,True,Yes,3.5,79.4,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+221,C=CN1C=CC=NCC=CC1=C,-5.16,Medium,85.5,True,Yes,4.0,82.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+237,C=C1C(=O)CC2C(CC)CC12,-5.12,High,85.5,True,Yes,4.0,85.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+238,C=CC(C=CC)C(CO)=NC,-5.88,Medium,85.5,True,Yes,3.5,73.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+243,C=C(C)C(CCN)C(C)CC,-5.22,Medium,85.5,True,Yes,3.5,82.4,Medium,Low,Medium,Medium,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+246,CNC1=CC(OC)CCC1(C)C,-5.51,Medium,85.5,True,Yes,3.5,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+247,C=C(C)C(C)(NC)OCC,-5.63,Medium,85.5,True,Yes,3.5,74.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+255,CC(=O)OCC1C2CCOC(C)C21,-5.98,Medium,85.5,True,Yes,4.0,78.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+259,C=C(C)C12CC3C=C(CN)C1C2C3,-5.51,Medium,85.5,True,Yes,3.5,91.3,High (>90%),Low,Medium,Medium,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+263,C=CC=CN=C1COC(=O)OC1C,-5.92,Medium,85.5,True,Yes,4.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+268,CCC1OC2(O)C3CCCC2C1C3,-5.68,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+270,C=CNC1CCC(C)(C=C)C1C=C,-4.92,High,85.5,True,Yes,3.5,88.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+276,C=CNC1=C2CC(NCC2C)C1C,-5.89,Medium,85.5,True,Yes,3.0,81.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+278,CCC1(C)OC=CC2C(CO)CC21,-5.67,Medium,85.5,True,Yes,3.5,84.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+283,CCNC1(C2(C)C=C2)CC2CC1=N2,-5.78,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+288,C=C1CCC2N=C2OC(OCC)=N1,-5.95,Medium,85.5,True,Yes,4.0,80.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+294,C=CNC(=C)N1C=NC=CC=C1C,-5.61,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+297,C#CC(C)C(C#C)C1(C)CC1CO,-5.72,Medium,85.5,True,Yes,3.5,78.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+299,C=CCC=CC1NCCC(C)C1=C,-5.03,High,85.5,True,Yes,3.5,86.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+301,CC1=CC(C)(C)C2C(C)OCN12,-5.2,Medium,85.5,True,Yes,4.0,84.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+304,CC1CC1CC1CCC(N)C12C=C2,-5.41,Medium,85.5,True,Yes,3.5,90.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+326,CC1CC2(CC2C)C(O)C2CC12,-5.43,Medium,85.5,True,Yes,3.5,87.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+330,C1CC2C3CC4C3C2C2CC42CO1,-5.2,Medium,85.5,True,Yes,4.0,93.0,High (>90%),Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+333,C=C(O)C1CC23CCNC2(C)C1C3,-5.9,Medium,85.5,True,Yes,3.0,89.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+334,C=CC1CN=CC2(C)CC=C1N2C,-5.34,Medium,85.5,True,Yes,4.0,83.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+335,C=C1CC(C)(C)C(C)(N=O)NO1,-5.95,Medium,85.5,True,Yes,3.5,80.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+336,CC(=O)CC12CC1CCC2C,-5.01,High,85.5,True,Yes,4.0,87.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+338,C=CC=CC(NC(=O)CC)C(=C)C,-5.52,Medium,85.5,True,Yes,3.5,80.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+340,CCC(N)C(C=CNC)=C(C)C,-5.98,Medium,85.5,True,Yes,3.0,76.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+342,CCOC1C=C(C)CC=C1CO,-5.77,Medium,85.5,True,Yes,3.5,78.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+346,CCC(O)CC(C)(CC)N(C)C,-5.58,Medium,85.5,True,Yes,3.5,77.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+348,CCCCC1(CC)C(C)CC1O,-4.98,High,85.5,True,Yes,3.5,88.7,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+350,CNC1CCC(C)C1(C)C,-5.24,Medium,85.5,True,Yes,3.5,81.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+353,CCC(C)C(C=CNC)CS,-5.34,Medium,85.5,True,Yes,3.0,80.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+367,CCC1CNC2OC1CCC2(C)C,-5.45,Medium,85.5,True,Yes,3.5,85.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+370,Cc1coc2c1C(O)=NCC2C,-5.83,Medium,85.5,True,Yes,3.5,84.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+372,C=CCC=C1CN2CCCCC1C2,-4.78,High,85.5,True,Yes,4.0,89.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+384,C=CCC1=C(C(C)CC(N)=O)CS1,-5.85,Medium,85.5,True,Yes,3.5,82.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+386,CC1C2C=CC=CCC(C3CC3)C12,-4.32,High,85.5,True,Yes,4.0,98.1,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+391,C=CNC1C(CC(C)CO)=CC1C,-5.99,Medium,85.5,True,Yes,3.0,79.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+393,C=COC(=C)C1C=CCC=C1OC,-4.93,High,85.5,True,Yes,4.0,87.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+396,C=CCC1=CNC(=O)C1C(=C)CC,-5.54,Medium,85.5,True,Yes,3.5,82.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+406,CC1C=CC2CC3ON=CC3C12C,-5.25,Medium,85.5,True,Yes,4.0,89.2,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+409,C#CCC1C2OC(C#C)C=C(C)C12,-5.35,Medium,85.5,True,Yes,4.0,81.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+412,CCC(=CSC)C1(C)CC(C)(C)O1,-4.44,High,85.5,True,Yes,4.0,94.0,High (>90%),Low,Low,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+413,C#CC=CC1CC(O)C(OC=C)C1,-5.89,Medium,85.5,True,Yes,3.5,77.6,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+416,C=CC1C(=C)Cn2c1cc(C)c2C,-4.62,High,85.5,True,Yes,4.0,91.5,High (>90%),Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+433,C=CC1CC(C=CCNC)CN1C,-5.79,Medium,85.5,True,Yes,3.5,76.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+438,C=C1CC2=C(C)C(O)(C=CN1)C=C2,-6.0,Medium,85.5,True,Yes,3.0,81.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+440,C=C1C2(C)CC2OCC12CCC2O,-5.89,Medium,85.5,True,Yes,3.5,83.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+444,CCC1C=CCCC2CN(C=O)C12,-5.43,Medium,85.5,True,Yes,4.0,83.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+451,C=CC(C)CC1NC=COC1C,-5.45,Medium,85.5,True,Yes,3.5,81.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+463,CCC1CC2(C)C(C)OCOCC12,-5.11,High,85.5,True,Yes,4.0,87.9,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+465,C=CC(C)(C)CC1(CSC)CCN1,-5.09,High,85.5,True,Yes,3.5,87.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+481,CC=CC,-4.88,High,85.5,True,Yes,4.0,73.0,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+483,C=CC1C=CSn2[nH]cc(C)n1[nH]2,-5.95,Medium,85.5,True,Yes,3.0,85.9,Medium,Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+486,CCC1CC1C(C)(CC)C(C)CO,-4.97,High,85.5,True,Yes,3.5,89.8,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+488,CNCC1(C)OC(C)=CC1C,-5.67,Medium,85.5,True,Yes,3.5,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+500,CCC(C)C1=CCCC1CC=NO,-5.07,High,85.5,True,Yes,3.5,90.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,1,True,0,0
+502,CC1=CC#CCOCC(C)C(=O)C1,-5.65,Medium,85.5,True,Yes,4.0,78.3,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+508,C=NC1=C2C=CC(C)C2(C)CC=N1,-5.1,High,85.5,True,Yes,4.0,88.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+512,N#CC1(C=Cn2cccc2)CCC1,-5.12,High,85.5,True,Yes,4.0,89.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+513,CC1CC2CCC(=CC1(C)O)O2,-5.68,Medium,85.5,True,Yes,3.5,83.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+519,CC=CON1C=NCC1(C)COC,-5.96,Medium,85.5,True,Yes,4.0,75.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+526,CC1COCC=C2CC(=CC#N)C21,-5.5,Medium,85.5,True,Yes,4.0,84.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+529,C=CC1C(C)C(C2CC2CO)C1C,-5.33,Medium,85.5,True,Yes,3.5,87.0,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+549,CCC1C(N)CC2(CCCO2)C1C,-5.76,Medium,85.5,True,Yes,3.5,84.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+551,C=C1CC23CC(O1)OC2C=C(C)S3,-5.15,Medium,85.5,True,Yes,4.0,91.1,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+552,C=CC1COC(CC(C)OCC)C1,-5.13,High,85.5,True,Yes,4.0,84.6,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+554,CCC1CC2C=C(CN2C=O)N1C,-5.98,Medium,85.5,True,Yes,4.0,75.8,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Medium,2,True,0,0
+556,C#CN1C=COC=CC(C=CC)C1,-5.17,Medium,85.5,True,Yes,4.0,82.2,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+558,C=CC=CC=C1C=NC2CC2C=N1,-5.31,Medium,85.5,True,Yes,4.0,85.6,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+565,C=CN(C)C(=N)CC1CCC(=C)O1,-5.67,Medium,85.5,True,Yes,3.5,82.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+590,C=C(CC)C(C)CNC1=NOCC1,-5.75,Medium,85.5,True,Yes,3.5,81.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+615,C#CC1CNOCC2CC=C1C2=C,-5.86,Medium,85.5,True,Yes,3.5,79.1,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+620,CCC1OC(=N)C(C#N)CCC1C,-5.88,Medium,85.5,True,Yes,3.5,84.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+621,CCCC12SC3CCC3C1C2N,-5.59,Medium,85.5,True,Yes,3.5,87.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+636,CC(=O)c1sc(C)c2c1CC(C)=N2,-5.07,High,85.5,True,Yes,4.0,91.7,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+655,C=C(O)CC,-5.44,Medium,85.5,True,Yes,3.5,72.5,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+657,C=C1NC(CC)C2CCNC2C1C,-5.95,Medium,85.5,True,Yes,3.0,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+661,C=C1CC(C)(C)C(=O)C(N)=C1C,-5.9,Medium,85.5,True,Yes,3.5,79.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+666,CCC=CN(OCC)C(=O)C1CC1,-5.44,Medium,85.5,True,Yes,4.0,82.4,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+667,C=CC(C)(C)C1NCC2C(=N)CC21,-5.96,Medium,85.5,True,Yes,3.0,83.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+671,CCC12C=CC3CC3(C1)N(OC)C2,-5.24,Medium,85.5,True,Yes,4.0,87.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+676,C=CNC1CC(C)=C2CNCC21C,-5.99,Medium,85.5,True,Yes,3.0,80.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+682,C=CCC#CC1=NCCC(=C)C=C1,-4.94,High,85.5,True,Yes,4.0,85.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+688,C=C1CC2CC(CC(C)N1)C2C#N,-5.69,Medium,85.5,True,Yes,3.5,87.9,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+691,C=C1CCC(CN)=C1C(C=O)CC,-5.93,Medium,85.5,True,Yes,3.5,80.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,"primary_aliphatic_amine_on_reactive, aldehyde",False,Low,0,True,0,0
+697,C=CC1CC(=C)C2C3C(C)C3ON12,-5.34,Medium,85.5,True,Yes,4.0,85.7,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+701,C=C1CCCN(CC#N)C(=O)CC1,-5.96,Medium,85.5,True,Yes,4.0,77.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+705,CC1(N)C2CCCC(C#N)C1CC2,-5.91,Medium,85.5,True,Yes,3.5,85.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+708,CC12CC3COOC4(CCC4C1)C32,-5.25,Medium,85.5,True,Yes,4.0,91.7,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+713,Cc1[nH]ccc1C1=C2CCC1OC2,-5.42,Medium,85.5,True,Yes,3.5,89.5,Medium,Low,Medium,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+720,CCOOC=C1C=C1C(C)CC#N,-5.51,Medium,85.5,True,Yes,4.0,84.0,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+721,CN1CCC2C=CCCC(O)C21,-6.0,Medium,85.5,True,Yes,3.5,77.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+723,CC1CC2CCC3C4CN(OC23)C14,-5.39,Medium,85.5,True,Yes,4.0,91.1,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+735,CCCC1CN(C=N)N=CC=C1C,-5.65,Medium,85.5,True,Yes,3.5,83.5,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+745,C1=CC2(C=C3NCCCC3=C1)CC2,-5.09,High,85.5,True,Yes,3.5,91.4,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+746,C=C(S)C(=O)c1c(C)cn2c1CC2,-5.57,Medium,85.5,True,Yes,3.5,84.7,Medium,Low,Medium,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+748,C=C1CCC23C=C(C=C1[SH](C)C2)C3,-4.64,High,85.5,True,Yes,3.5,99.0,High (>90%),Low,Low,Medium,False,Low,0,False,Low,,False,Low,1,True,0,0
+768,C=C1C(C)=CC2C3CCC3C2C1O,-5.41,Medium,85.5,True,Yes,3.5,88.5,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+774,C=COC1(CC)C(C)COC2CC21,-5.15,High,85.5,True,Yes,4.0,87.3,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+781,C=C1C(=O)C12NC(C)C(C)C2(C)C,-5.87,Medium,85.5,True,Yes,3.5,81.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+790,CC1CC(=O)N2CC=CCCC2C1,-5.36,Medium,85.5,True,Yes,4.0,84.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Medium,2,True,0,0
+793,CC1C=CON(C2CC2C)C1C,-5.1,High,85.5,True,Yes,4.0,85.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+799,CCC1C(=O)C2CC2N2CC1C2,-5.84,Medium,85.5,True,Yes,4.0,82.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+807,C=C1C(C)CON(C=N)C1C(C)C,-5.71,Medium,85.5,True,Yes,3.5,82.1,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+808,C=C1C(=O)C(C)=CCCON=C1C,-5.69,Medium,85.5,True,Yes,4.0,80.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+811,CC(C=C1CC2CC12)NC1=CN=C1,-5.61,Medium,85.5,True,Yes,3.5,86.4,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+819,CCOOC(C=CC(C)=O)C1CC1,-5.65,Medium,85.5,True,Yes,4.0,80.8,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+831,CC1CC12CCCC2O,-5.55,Medium,85.5,True,Yes,3.5,80.2,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+833,CC,-5.08,High,85.5,True,Yes,4.0,68.3,Low,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+834,C=NC=C(CN)C(C)=CCC,-5.74,Medium,85.5,True,Yes,3.5,77.2,Medium,Low,Medium,Low,False,Medium,2,False,Medium,primary_aliphatic_amine_on_reactive,False,Low,0,True,0,0
+835,CC1CCC(C2=CC(C=O)C2=O)C1,-5.67,Medium,85.5,True,Yes,4.0,82.7,Medium,Low,Low,Low,False,Low,0,False,Medium,aldehyde,False,Low,0,True,0,0
+838,CC1(C)CCC2(C)C=CONC12C,-5.2,Medium,85.5,True,Yes,3.5,89.3,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+841,CC1CC#CC1C=CC1=COCO1,-5.28,Medium,85.5,True,Yes,4.0,84.9,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+846,C=CC1(C=C)OC2=CN3CC2C1C3,-5.45,Medium,85.5,True,Yes,4.0,84.0,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+849,CC1NC2CCC3CCC1(C)C3C2,-5.09,High,85.5,True,Yes,3.5,91.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+867,COCC1C2CCC3CC3N1C2C,-5.48,Medium,85.5,True,Yes,4.0,86.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+874,CC1=CC2OCC(C)(C)C1CC2O,-5.77,Medium,85.5,True,Yes,3.5,85.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+875,C=CC12CCOC3CC1(NC)CC32,-5.84,Medium,85.5,True,Yes,3.5,85.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+880,C=CC=CC1C2CC(CC=O)NC12,-5.97,Medium,85.5,True,Yes,3.5,79.3,Medium,Low,Medium,Low,False,Medium,2,False,Medium,aldehyde,False,Low,0,True,0,0
+882,C#CC1(C)C=CCC(C=C)SC1,-4.6,High,85.5,True,Yes,4.0,88.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+888,CC12COC(=CN1)CCC1CCC12,-5.49,Medium,85.5,True,Yes,3.5,90.8,High (>90%),Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+890,C=CC(C)C1(C)CCCC=CN1,-4.9,High,85.5,True,Yes,3.5,87.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+905,CC1C2CC3C2C2(C#N)OC1(C)C32,-5.74,Medium,85.5,True,Yes,4.0,93.3,High (>90%),Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+918,C=C1CCNC2=CC3C=C(O)C2C13,-5.94,Medium,85.5,True,Yes,3.0,85.5,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+927,C=CC1CC(C)=CN(C)C2CC12N,-5.87,Medium,85.5,True,Yes,3.5,80.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+934,CC1=CC=CC2(CCN=N1)CC2N,-5.93,Medium,85.5,True,Yes,3.5,84.7,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+938,CC12C=CC(=C1N)C1C=C2CCO1,-5.95,Medium,85.5,True,Yes,3.5,83.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+939,CC12C=NC1NCC13CC1CC3C2,-5.83,Medium,85.5,True,Yes,3.5,86.2,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+941,C#CC1C(=C)C(C)(C(C)CO)C1C,-5.45,Medium,85.5,True,Yes,3.5,82.1,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+953,CCC(C)SC,-4.74,High,85.5,True,Yes,4.0,78.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+954,C=CC(C)NC1CCN(CC)C1C,-5.61,Medium,85.5,True,Yes,3.5,78.9,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+961,CC1C2CC3CC2C1N1CCC31,-5.17,Medium,85.5,True,Yes,4.0,88.3,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+972,C=C1C2C3C(C)C3C13CC1C3=NN12,-5.63,Medium,85.5,True,Yes,4.0,87.8,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+975,C=CC1CCC2(O)CCOCC12C,-5.77,Medium,85.5,True,Yes,3.5,82.7,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0
+977,C=CC=C(C1=COC=CN1)C1CC1,-5.27,Medium,85.5,True,Yes,3.5,87.8,Medium,Low,Medium,Medium,False,Medium,2,False,Low,,False,Low,0,True,0,0
+979,C=C1NC2C3CC1(N(C)CC)CC32,-5.81,Medium,85.5,True,Yes,3.5,84.6,Medium,Low,Medium,Low,False,Medium,2,False,Low,,False,Low,0,True,0,0
+990,CCC1OCCCC12C=COC2,-5.23,Medium,85.5,True,Yes,4.0,85.2,Medium,Low,Low,Medium,False,Low,0,False,Low,,False,Low,0,True,0,0
+993,CC1(CC(O)C2C=CO2)C=CC1,-5.78,Medium,85.5,True,Yes,3.5,81.4,Medium,Low,Low,Low,False,Low,0,False,Low,,False,Low,0,True,0,0

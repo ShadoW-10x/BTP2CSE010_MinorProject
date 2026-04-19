@@ -1,0 +1,25 @@
+2026-04-16 16:45:27,867 [PHASE4] Docking hits loaded  : 14
+2026-04-16 16:45:27,867 [PHASE4] ADMET records loaded : 27
+2026-04-16 16:45:27,871 [PHASE4] Merged records       : 14
+2026-04-16 16:45:27,871 [PHASE4] Computing structural features and similarities...
+2026-04-16 16:45:27,902 [PHASE4] Computing composite scores...
+2026-04-16 16:45:27,913 [PHASE4] =======================================================
+2026-04-16 16:45:27,913 [PHASE4]   Total analyzed       : 14
+2026-04-16 16:45:27,913 [PHASE4]   Unique scaffolds     : 4
+2026-04-16 16:45:27,913 [PHASE4]   Covalent warheads    : 0
+2026-04-16 16:45:27,913 [PHASE4]   Best composite score : 36.2
+2026-04-16 16:45:27,913 [PHASE4]   ✅ Final shortlist   : 14 molecules
+2026-04-16 16:45:27,913 [PHASE4]   Top 5: mol_026, mol_020, mol_016, mol_019, mol_027
+2026-04-16 16:45:27,913 [PHASE4] =======================================================
+2026-04-19 03:45:09,161 [PHASE4] Docking hits loaded  : 0
+2026-04-19 03:45:09,161 [PHASE4] ADMET records loaded : 722
+2026-04-19 03:45:09,169 [PHASE4] Merged records       : 0
+2026-04-19 03:45:09,169 [PHASE4] Computing structural features and similarities...
+2026-04-19 04:58:03,338 [PHASE4] Docking hits loaded  : 0
+2026-04-19 04:58:03,339 [PHASE4] ADMET records loaded : 722
+2026-04-19 04:58:03,343 [PHASE4] Merged records       : 0
+2026-04-19 04:58:03,343 [PHASE4] Computing structural features and similarities...
+2026-04-19 18:36:20,600 [PHASE4] Docking hits loaded  : 0
+2026-04-19 18:36:20,601 [PHASE4] ADMET records loaded : 722
+2026-04-19 18:36:20,607 [PHASE4] Merged records       : 0
+2026-04-19 18:36:20,607 [PHASE4] Computing structural features and similarities...

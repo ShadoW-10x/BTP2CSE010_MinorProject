@@ -1,0 +1,8 @@
+REMARK  Name = 481
+ROOT
+ATOM      1  C   LIG A   1      -1.947   0.015   0.163  1.00  0.00      0.000 C
+ATOM      2  C   LIG A   1      -0.504   0.383   0.282  1.00  0.00      0.000 C
+ATOM      3  C   LIG A   1       0.504  -0.383  -0.164  1.00  0.00      0.000 C
+ATOM      4  C   LIG A   1       1.947  -0.015  -0.046  1.00  0.00      0.000 C
+ENDROOT
+TORSDOF 0

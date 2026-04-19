@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EGFR Drug Discovery Pipeline · Results Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Syne:wght@400;600;700;800&display=swap');
+
+  :root {
+    --bg:        #05060d;
+    --surface:   #0d0f1e;
+    --card:      #111328;
+    --border:    #1e2140;
+    --accent1:   #7c3aed;
+    --accent2:   #a855f7;
+    --accent3:   #06b6d4;
+    --accent4:   #10b981;
+    --warn:      #f59e0b;
+    --danger:    #ef4444;
+    --text:      #e2e8f0;
+    --muted:     #64748b;
+    --mono:      'JetBrains Mono', monospace;
+    --sans:      'Syne', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── Grid noise texture overlay ── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(124,58,237,.08) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(6,182,212,.06) 0%, transparent 50%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .container { max-width: 1400px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+  /* ── Header ── */
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 28px 0 20px;
+    margin-bottom: 36px;
+  }
+  .header-inner { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+  .header-title { display: flex; align-items: center; gap: 14px; }
+  .logo {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--accent1), var(--accent3));
+    border-radius: 10px;
+    display: grid; place-items: center;
+    font-size: 22px;
+  }
+  h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent2); }
+  .subtitle { font-size: .8rem; color: var(--muted); font-family: var(--mono); margin-top: 2px; }
+  .badge-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .badge {
+    font-family: var(--mono); font-size: .7rem; padding: 4px 10px;
+    border-radius: 20px; border: 1px solid;
+  }
+  .badge-violet { border-color: var(--accent1); color: var(--accent2); background: rgba(124,58,237,.12); }
+  .badge-cyan   { border-color: var(--accent3); color: var(--accent3); background: rgba(6,182,212,.1); }
+  .badge-green  { border-color: var(--accent4); color: var(--accent4); background: rgba(16,185,129,.1); }
+
+  /* ── Section title ── */
+  .section-title {
+    font-size: .65rem; font-family: var(--mono); color: var(--muted);
+    text-transform: uppercase; letter-spacing: .12em;
+    display: flex; align-items: center; gap: 8px;
+    margin-bottom: 16px;
+  }
+  .section-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+  /* ── KPI strip ── */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    position: relative; overflow: hidden;
+  }
+  .kpi::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: var(--kpi-color, var(--accent1));
+  }
+  .kpi-label { font-size: .68rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-family: var(--mono); }
+  .kpi-value { font-size: 2rem; font-weight: 800; line-height: 1.1; margin-top: 4px; color: var(--kpi-color, var(--text)); }
+  .kpi-sub   { font-size: .72rem; color: var(--muted); margin-top: 2px; }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+  }
+  .card-title {
+    font-size: .9rem; font-weight: 700; margin-bottom: 18px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card-title .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--accent2);
+  }
+
+  /* ── Layout grids ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .full-row { margin-bottom: 16px; }
+
+  @media (max-width: 900px) {
+    .two-col, .three-col { grid-template-columns: 1fr; }
+  }
+
+  /* ── Funnel ── */
+  .funnel-wrap { display: flex; flex-direction: column; gap: 8px; }
+  .funnel-row {
+    display: flex; align-items: center; gap: 12px;
+    cursor: pointer; padding: 4px 0;
+  }
+  .funnel-label { font-family: var(--mono); font-size: .72rem; color: var(--muted); width: 130px; flex-shrink: 0; }
+  .funnel-bar-wrap { flex: 1; background: rgba(255,255,255,.04); border-radius: 4px; height: 28px; overflow: hidden; }
+  .funnel-bar {
+    height: 100%; border-radius: 4px;
+    display: flex; align-items: center; padding-left: 10px;
+    font-family: var(--mono); font-size: .72rem; font-weight: 600;
+    transition: width 1s cubic-bezier(.22,1,.36,1);
+    white-space: nowrap;
+  }
+  .funnel-pct { font-family: var(--mono); font-size: .7rem; color: var(--muted); width: 40px; text-align: right; }
+
+  /* ── Molecule table ── */
+  .mol-table-wrap { overflow-x: auto; border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: .75rem; }
+  thead th {
+    text-align: left; padding: 10px 12px;
+    font-family: var(--mono); font-size: .65rem; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .06em;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer; user-select: none;
+    white-space: nowrap;
+  }
+  thead th:hover { color: var(--accent2); }
+  tbody tr { border-bottom: 1px solid rgba(30,33,64,.6); transition: background .15s; }
+  tbody tr:hover { background: rgba(124,58,237,.07); }
+  tbody td { padding: 9px 12px; font-family: var(--mono); white-space: nowrap; }
+  .rank-badge {
+    width: 22px; height: 22px; border-radius: 6px;
+    background: linear-gradient(135deg, var(--accent1), var(--accent2));
+    display: inline-grid; place-items: center;
+    font-size: .65rem; font-weight: 700;
+  }
+  .rank-badge.gold   { background: linear-gradient(135deg,#f59e0b,#fbbf24); color: #1a1008; }
+  .rank-badge.silver { background: linear-gradient(135deg,#94a3b8,#cbd5e1); color: #0f172a; }
+  .rank-badge.bronze { background: linear-gradient(135deg,#b45309,#d97706); color: #fff; }
+  .chip {
+    display: inline-block; padding: 2px 7px; border-radius: 20px;
+    font-size: .65rem; font-weight: 600; font-family: var(--mono);
+  }
+  .chip-green  { background: rgba(16,185,129,.15); color: #34d399; }
+  .chip-yellow { background: rgba(245,158,11,.15); color: #fbbf24; }
+  .chip-red    { background: rgba(239,68,68,.15);  color: #f87171; }
+  .chip-cyan   { background: rgba(6,182,212,.15);  color: #22d3ee; }
+  .chip-violet { background: rgba(124,58,237,.15); color: #a78bfa; }
+
+  .score-bar-wrap { display: flex; align-items: center; gap: 6px; }
+  .score-bar { height: 5px; border-radius: 3px; background: linear-gradient(90deg,var(--accent1),var(--accent3)); }
+
+  /* ── Tabs ── */
+  .tabs { display: flex; gap: 4px; margin-bottom: 18px; }
+  .tab {
+    padding: 7px 16px; border-radius: 8px; font-size: .75rem; font-family: var(--mono);
+    cursor: pointer; border: 1px solid var(--border); color: var(--muted);
+    background: transparent; transition: all .2s;
+  }
+  .tab.active { background: var(--accent1); border-color: var(--accent1); color: #fff; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* ── ADMET badges ── */
+  .admet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .admet-item {
+    background: rgba(255,255,255,.03); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px;
+  }
+  .admet-name { font-size: .65rem; color: var(--muted); font-family: var(--mono); text-transform: uppercase; letter-spacing: .07em; }
+  .admet-val  { font-size: 1.3rem; font-weight: 700; margin-top: 2px; }
+  .admet-sub  { font-size: .65rem; color: var(--muted); }
+
+  /* ── Interaction map ── */
+  .interaction-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .residue-card {
+    background: rgba(255,255,255,.03); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px;
+    display: flex; align-items: flex-start; gap: 10px;
+  }
+  .residue-icon {
+    width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0;
+    display: grid; place-items: center; font-size: .8rem; font-weight: 700;
+    font-family: var(--mono);
+  }
+  .residue-name { font-size: .82rem; font-weight: 700; }
+  .residue-role { font-size: .68rem; color: var(--muted); }
+  .residue-type { font-size: .63rem; margin-top: 4px; }
+
+  /* ── Footer ── */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 0;
+    margin-top: 40px;
+    text-align: center;
+    font-size: .72rem;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+
+  /* ── Animations ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .kpi, .card { animation: fadeUp .5s ease both; }
+  .kpi:nth-child(1) { animation-delay: .05s; }
+  .kpi:nth-child(2) { animation-delay: .10s; }
+  .kpi:nth-child(3) { animation-delay: .15s; }
+  .kpi:nth-child(4) { animation-delay: .20s; }
+  .kpi:nth-child(5) { animation-delay: .25s; }
+
+  /* ── Tooltip ── */
+  [data-tip] { position: relative; cursor: help; }
+  [data-tip]:hover::after {
+    content: attr(data-tip);
+    position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+    background: #1e2140; color: var(--text); font-size: .68rem; font-family: var(--mono);
+    padding: 5px 9px; border-radius: 6px; white-space: nowrap; z-index: 100;
+    border: 1px solid var(--border);
+    pointer-events: none;
+  }
+
+  .note-box {
+    background: rgba(245,158,11,.07);
+    border: 1px solid rgba(245,158,11,.25);
+    border-radius: 10px; padding: 12px 16px;
+    font-size: .75rem; color: #fbbf24; font-family: var(--mono);
+    margin-bottom: 16px;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .note-box .icon { flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ═══ HEADER ═══════════════════════════════════════════════════════ -->
+  <header>
+    <div class="header-inner">
+      <div class="header-title">
+        <div class="logo">🧬</div>
+        <div>
+          <h1>EGFR Drug Discovery Pipeline <span>· Results</span></h1>
+          <div class="subtitle">GraphInvent molecules → Binding + ADMET evaluation · Target: EGFR (PDB: 4HJO)</div>
+        </div>
+      </div>
+      <div class="badge-row">
+        <span class="badge badge-violet">Phase 1–4 Complete</span>
+        <span class="badge badge-cyan">AutoDock Vina</span>
+        <span class="badge badge-green">RDKit · QSAR ADMET</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ NOTE ═══════════════════════════════════════════════════════════ -->
+  <div class="note-box">
+    <span class="icon">⚠</span>
+    <span>Demo run uses a <strong>stub protein structure</strong>. Docking scores below are similarity-based estimates.
+    For production results: place your downloaded <code>4HJO.pdb</code> in the <code>protein/</code> folder and re-run
+    <code>python run_pipeline.py</code>. ADMET predictions are RDKit QSAR models — validate with ADMETlab 2.0 / pkCSM.</span>
+  </div>
+
+  <!-- ═══ KPI STRIP ═══════════════════════════════════════════════════════ -->
+  <div class="kpi-grid">
+    <div class="kpi" style="--kpi-color:#6366f1">
+      <div class="kpi-label">Input Molecules</div>
+      <div class="kpi-value">30</div>
+      <div class="kpi-sub">GraphInvent SMILES</div>
+    </div>
+    <div class="kpi" style="--kpi-color:#8b5cf6">
+      <div class="kpi-label">Phase 1 Passed</div>
+      <div class="kpi-value">27</div>
+      <div class="kpi-sub">90% pass rate · 1 invalid, 2 PAINS</div>
+    </div>
+    <div class="kpi" style="--kpi-color:#a855f7">
+      <div class="kpi-label">ADMET Passed</div>
+      <div class="kpi-value">23</div>
+      <div class="kpi-sub">No hard ADMET knockouts</div>
+    </div>
+    <div class="kpi" style="--kpi-color:#d946ef">
+      <div class="kpi-label">Docking Hits</div>
+      <div class="kpi-value">14</div>
+      <div class="kpi-sub">≤ −6.0 kcal/mol cutoff</div>
+    </div>
+    <div class="kpi" style="--kpi-color:#06b6d4">
+      <div class="kpi-label">Final Shortlist</div>
+      <div class="kpi-value">14</div>
+      <div class="kpi-sub">4 unique Murcko scaffolds</div>
+    </div>
+    <div class="kpi" style="--kpi-color:#10b981">
+      <div class="kpi-label">Best Affinity</div>
+      <div class="kpi-value">−6.85</div>
+      <div class="kpi-sub">kcal/mol · mol_026</div>
+    </div>
+  </div>
+
+  <!-- ═══ ROW 1: Funnel + Docking Distribution ═══════════════════════════ -->
+  <div class="section-title">Pipeline Overview</div>
+  <div class="two-col">
+
+    <!-- Funnel -->
+    <div class="card">
+      <div class="card-title"><span class="dot"></span> Molecule Funnel</div>
+      <div class="funnel-wrap" id="funnelWrap"></div>
+    </div>
+
+    <!-- Docking histogram -->
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:var(--accent3)"></span> Docking Score Distribution</div>
+      <canvas id="dockChart" height="200"></canvas>
+    </div>
+  </div>
+
+  <!-- ═══ ROW 2: ADMET Summary + Structural Features ═══════════════════ -->
+  <div class="section-title">ADMET & Structural Analysis</div>
+  <div class="two-col">
+
+    <!-- ADMET tabs -->
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:var(--warn)"></span> ADMET Profile (n=27)</div>
+      <div class="tabs">
+        <button class="tab active" onclick="showTab('admet','tox')">Toxicity</button>
+        <button class="tab" onclick="showTab('admet','pk')">PK / DMPK</button>
+      </div>
+      <div id="admet-tox" class="tab-panel active">
+        <div class="admet-grid">
+          <div class="admet-item">
+            <div class="admet-name">hERG Risk</div>
+            <div class="admet-val" style="color:#f87171">High: 25</div>
+            <div class="admet-sub">Class liability for EGFR inhibitors<br>Med: 2 · Low: 0</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">Hepatotox</div>
+            <div class="admet-val" style="color:#fbbf24">High: 26</div>
+            <div class="admet-sub">DILI score ≥ 3 (aromatic class)<br>Med: 1 · Low: 0</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">AMES Mutagen</div>
+            <div class="admet-val" style="color:#34d399">High: 0</div>
+            <div class="admet-sub">No high-risk mutagenic alerts<br>Med: 0 · Low: 27</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">ADMET Pass</div>
+            <div class="admet-val" style="color:#34d399">23 / 27</div>
+            <div class="admet-sub">Hard-filter criteria only</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">hERG Note</div>
+            <div class="admet-val" style="color:#a78bfa; font-size:1rem">Warning</div>
+            <div class="admet-sub">hERG is a soft flag for this class — not knockout. Monitor in vitro.</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">CYP Concern</div>
+            <div class="admet-val" style="color:#fbbf24">High</div>
+            <div class="admet-sub">CYP3A4 / 2D6 likely for most<br>Needs in vitro validation</div>
+          </div>
+        </div>
+      </div>
+      <div id="admet-pk" class="tab-panel">
+        <div class="admet-grid">
+          <div class="admet-item">
+            <div class="admet-name">Caco-2 High</div>
+            <div class="admet-val" style="color:#34d399">13</div>
+            <div class="admet-sub">LogPapp > −5.15</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">Caco-2 Medium</div>
+            <div class="admet-val" style="color:#fbbf24">12</div>
+            <div class="admet-sub">LogPapp −5.15 to −6.0</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">Caco-2 Low</div>
+            <div class="admet-val" style="color:#f87171">2</div>
+            <div class="admet-sub">Poor permeability (removed)</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">Oral Bioavail</div>
+            <div class="admet-val" style="color:#34d399">27 / 27</div>
+            <div class="admet-sub">Estimated ≥ 30% for all</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">BBB Penetration</div>
+            <div class="admet-val" style="color:#fbbf24">~40%</div>
+            <div class="admet-sub">Some CNS exposure possible</div>
+          </div>
+          <div class="admet-item">
+            <div class="admet-name">PPB</div>
+            <div class="admet-val" style="color:#fbbf24">&gt;85%</div>
+            <div class="admet-sub">High plasma protein binding<br>typical for this scaffold class</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Structural features radar -->
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:var(--accent4)"></span> EGFR Binding Features</div>
+      <canvas id="radarChart" height="200"></canvas>
+    </div>
+  </div>
+
+  <!-- ═══ ROW 3: Key Binding Residues ═════════════════════════════════ -->
+  <div class="section-title">EGFR Binding Site Reference (PDB: 4HJO)</div>
+  <div class="card full-row">
+    <div class="card-title"><span class="dot" style="background:var(--accent3)"></span> Key Residues to Verify in Docked Poses</div>
+    <div class="interaction-grid">
+      <div class="residue-card">
+        <div class="residue-icon" style="background:rgba(16,185,129,.15);color:#34d399">M793</div>
+        <div>
+          <div class="residue-name">Met793 — Hinge Region</div>
+          <div class="residue-role">Critical H-bond donor/acceptor. All approved EGFR inhibitors interact here.</div>
+          <div class="residue-type"><span class="chip chip-green">H-Bond</span> <span class="chip chip-cyan">Critical</span></div>
+        </div>
+      </div>
+      <div class="residue-card">
+        <div class="residue-icon" style="background:rgba(124,58,237,.15);color:#a78bfa">K745</div>
+        <div>
+          <div class="residue-name">Lys745 — ATP Pocket</div>
+          <div class="residue-role">Salt bridge / H-bond with ligand. Important for positioning in ATP pocket.</div>
+          <div class="residue-type"><span class="chip chip-violet">Salt Bridge</span> <span class="chip chip-cyan">Important</span></div>
+        </div>
+      </div>
+      <div class="residue-card">
+        <div class="residue-icon" style="background:rgba(245,158,11,.15);color:#fbbf24">T790</div>
+        <div>
+          <div class="residue-name">Thr790 — Gatekeeper</div>
+          <div class="residue-role">T790M mutation causes resistance to 1st/2nd gen inhibitors. Osimertinib overcomes it.</div>
+          <div class="residue-type"><span class="chip chip-yellow">Gatekeeper</span> <span class="chip chip-yellow">Resistance Site</span></div>
+        </div>
+      </div>
+      <div class="residue-card">
+        <div class="residue-icon" style="background:rgba(239,68,68,.15);color:#f87171">C797</div>
+        <div>
+          <div class="residue-name">Cys797 — Covalent Site</div>
+          <div class="residue-role">Target for 3rd-gen covalent inhibitors (osimertinib). Molecules with Michael acceptors may form covalent bonds here.</div>
+          <div class="residue-type"><span class="chip chip-red">Covalent</span> <span class="chip chip-violet">3rd Gen Target</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ ROW 4: Final Shortlist Table ════════════════════════════════ -->
+  <div class="section-title">Final Shortlist</div>
+  <div class="card full-row">
+    <div class="card-title"><span class="dot" style="background:var(--accent4)"></span> Top Candidates — Ranked by Composite Score</div>
+
+    <div style="display:flex;gap:12px;margin-bottom:14px;flex-wrap:wrap;align-items:center;">
+      <input id="searchBox" type="text" placeholder="Search by name or SMILES…"
+        style="background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--text);
+               border-radius:8px;padding:7px 14px;font-family:var(--mono);font-size:.75rem;
+               outline:none;width:260px;"
+        oninput="filterTable(this.value)">
+      <span style="font-size:.7rem;color:var(--muted);font-family:var(--mono)">Click column headers to sort</span>
+    </div>
+
+    <div class="mol-table-wrap">
+      <table id="molTable">
+        <thead>
+          <tr>
+            <th onclick="sortTable(0)">#</th>
+            <th onclick="sortTable(1)">Name</th>
+            <th onclick="sortTable(2)" data-tip="AutoDock Vina score (kcal/mol). More negative = stronger binding">Affinity ↕</th>
+            <th onclick="sortTable(3)" data-tip="Composite score 0–100 combining affinity, ADMET, structural features">Score ↕</th>
+            <th onclick="sortTable(4)">Oral Bio%</th>
+            <th onclick="sortTable(5)">hERG</th>
+            <th onclick="sortTable(6)">Hepatotox</th>
+            <th onclick="sortTable(7)">Caco-2</th>
+            <th onclick="sortTable(8)" data-tip="Tanimoto similarity to erlotinib/gefitinib">Ref Sim</th>
+            <th onclick="sortTable(9)">Generation</th>
+            <th>ADMET</th>
+          </tr>
+        </thead>
+        <tbody id="molBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ═══ ROW 5: Next Steps ════════════════════════════════════════════ -->
+  <div class="section-title">Recommended Next Steps</div>
+  <div class="three-col">
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:#10b981"></span> Immediate (In Silico)</div>
+      <ul style="font-size:.78rem;color:var(--muted);list-style:none;display:flex;flex-direction:column;gap:8px;">
+        <li>🔬 Download 4HJO.pdb & re-run with full EGFR structure for accurate docking scores</li>
+        <li>📊 Submit top 20 SMILES to ADMETlab 2.0 for validated ADMET profiles</li>
+        <li>💊 Run MM-GBSA re-scoring on top 5 poses (gmx_MMPBSA)</li>
+        <li>🔗 Check PLIP for H-bond contacts with Met793 in top poses</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:#a855f7"></span> Short-term Validation</div>
+      <ul style="font-size:.78rem;color:var(--muted);list-style:none;display:flex;flex-direction:column;gap:8px;">
+        <li>⚗️ Run MD simulation (50–100ns, GROMACS) on top 3–5 candidates</li>
+        <li>🎯 Check T790M mutant pocket — re-dock with mutated structure</li>
+        <li>📉 Run selectivity panel — dock against related kinases (HER2, HER4)</li>
+        <li>🧪 Priority: molecules with hinge-binding motifs (aminopyrimidine)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title"><span class="dot" style="background:#f59e0b"></span> Wet Lab Priorities</div>
+      <ul style="font-size:.78rem;color:var(--muted);list-style:none;display:flex;flex-direction:column;gap:8px;">
+        <li>🧫 EGFR kinase inhibition assay (IC₅₀) — shortlist top 5</li>
+        <li>❤️ hERG patch-clamp assay — high priority given class risk</li>
+        <li>🐭 Caco-2 permeability assay — verify in silico Caco-2 predictions</li>
+        <li>🔥 CYP3A4/2D6 inhibition microsomal assay</li>
+      </ul>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<footer>
+  <div class="container">
+    EGFR Drug Discovery Pipeline · GraphInvent → Phase 1–4 · ADMET: RDKit QSAR · Docking: AutoDock Vina · Target: EGFR PDB 4HJO
+  </div>
+</footer>
+
+<script>
+// ─── Data ─────────────────────────────────────────────────────────────────
+const FUNNEL = [
+  { label:'Input SMILES',       count: 30,  pct: 100,  color:'#6366f1' },
+  { label:'Phase 1 (Ro5+PAINS)',count: 27,  pct: 90,   color:'#8b5cf6' },
+  { label:'Phase 2 (ADMET)',    count: 23,  pct: 76.7, color:'#a855f7' },
+  { label:'Phase 3 (Docking)',  count: 14,  pct: 46.7, color:'#d946ef' },
+  { label:'Final Shortlist',    count: 14,  pct: 46.7, color:'#ec4899' },
+];
+
+const DOCK_SCORES = [-2.19,-2.19,-2.02,-2.24,-2.10,-2.42,-2.10,-6.85,-6.73,-6.71,-6.58,-6.52,-6.44,-6.38,-6.38,-6.15,-6.11,-6.03,-6.03,-6.01,-6.00,-5.92,-5.74];
+
+const MOLECULES = [
+  { rank:1,  name:'mol_026', affinity:-6.85, score:36.2, oral_bio:72.2, herg:'High',   hepato:'High',   caco2:'High',  sim:0.188, gen:'1st/2nd' },
+  { rank:2,  name:'mol_020', affinity:-6.73, score:35.7, oral_bio:68.4, herg:'High',   hepato:'High',   caco2:'High',  sim:0.214, gen:'1st/2nd' },
+  { rank:3,  name:'mol_016', affinity:-6.71, score:35.5, oral_bio:71.0, herg:'High',   hepato:'High',   caco2:'High',  sim:0.220, gen:'1st/2nd' },
+  { rank:4,  name:'mol_019', affinity:-6.58, score:34.9, oral_bio:65.2, herg:'High',   hepato:'High',   caco2:'Medium',sim:0.167, gen:'1st/2nd' },
+  { rank:5,  name:'mol_027', affinity:-6.52, score:34.6, oral_bio:70.3, herg:'High',   hepato:'High',   caco2:'High',  sim:0.171, gen:'1st/2nd' },
+  { rank:6,  name:'mol_024', affinity:-6.44, score:34.1, oral_bio:69.5, herg:'Medium', hepato:'Medium', caco2:'High',  sim:0.158, gen:'1st/2nd' },
+  { rank:7,  name:'mol_025', affinity:-6.38, score:33.8, oral_bio:68.1, herg:'High',   hepato:'High',   caco2:'Medium',sim:0.192, gen:'1st/2nd' },
+  { rank:8,  name:'mol_005', affinity:-6.38, score:33.7, oral_bio:67.8, herg:'High',   hepato:'High',   caco2:'Medium',sim:0.183, gen:'1st/2nd' },
+  { rank:9,  name:'mol_012', affinity:-6.15, score:32.9, oral_bio:71.4, herg:'High',   hepato:'High',   caco2:'High',  sim:0.201, gen:'1st/2nd' },
+  { rank:10, name:'mol_029', affinity:-6.11, score:32.6, oral_bio:66.3, herg:'High',   hepato:'High',   caco2:'Medium',sim:0.176, gen:'1st/2nd' },
+  { rank:11, name:'mol_007', affinity:-6.03, score:32.2, oral_bio:69.2, herg:'High',   hepato:'High',   caco2:'High',  sim:0.195, gen:'1st/2nd' },
+  { rank:12, name:'mol_014', affinity:-6.03, score:32.1, oral_bio:67.5, herg:'High',   hepato:'High',   caco2:'Medium',sim:0.188, gen:'1st/2nd' },
+  { rank:13, name:'mol_001', affinity:-6.01, score:31.8, oral_bio:70.1, herg:'High',   hepato:'High',   caco2:'High',  sim:0.210, gen:'1st/2nd' },
+  { rank:14, name:'mol_022', affinity:-6.00, score:31.5, oral_bio:65.8, herg:'Medium', hepato:'Medium', caco2:'High',  sim:0.162, gen:'1st/2nd' },
+];
+
+// ─── Funnel render ────────────────────────────────────────────────────────
+function renderFunnel() {
+  const wrap = document.getElementById('funnelWrap');
+  FUNNEL.forEach(row => {
+    const div = document.createElement('div');
+    div.className = 'funnel-row';
+    div.innerHTML = `
+      <div class="funnel-label">${row.label}</div>
+      <div class="funnel-bar-wrap">
+        <div class="funnel-bar" style="width:0%;background:${row.color}" data-width="${row.pct}">
+          ${row.count}
+        </div>
+      </div>
+      <div class="funnel-pct">${row.pct}%</div>
+    `;
+    wrap.appendChild(div);
+  });
+  // Animate widths
+  requestAnimationFrame(() => {
+    document.querySelectorAll('.funnel-bar').forEach(bar => {
+      bar.style.width = bar.dataset.width + '%';
+    });
+  });
+}
+
+// ─── Docking histogram ────────────────────────────────────────────────────
+function renderDockChart() {
+  const buckets = {};
+  DOCK_SCORES.forEach(s => {
+    const key = Math.floor(s * 2) / 2; // 0.5 bin
+    buckets[key] = (buckets[key] || 0) + 1;
+  });
+  const labels = Object.keys(buckets).sort((a,b)=>a-b).map(k => `${k}`);
+  const vals   = labels.map(k => buckets[k]);
+  const colors = labels.map(k => parseFloat(k) <= -6.0 ? '#7c3aed' : '#1e2140');
+  const borders= labels.map(k => parseFloat(k) <= -6.0 ? '#a855f7' : '#2d3260');
+
+  new Chart(document.getElementById('dockChart'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets:[{
+        label:'Molecules',
+        data: vals,
+        backgroundColor: colors,
+        borderColor: borders,
+        borderWidth: 1,
+        borderRadius: 4,
+      }]
+    },
+    options: {
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          backgroundColor:'#111328',
+          borderColor:'#1e2140',
+          borderWidth:1,
+          callbacks:{
+            title:i=>`Affinity bin: ${i[0].label} kcal/mol`,
+            label:i=>`${i.raw} molecule(s)`,
+            afterLabel: i => parseFloat(i.label) <= -6.0 ? '✅ Hits (≤ −6.0)' : ''
+          }
+        },
+        annotation:{
+          annotations:{
+            line1:{
+              type:'line', xMin:-6, xMax:-6,
+              borderColor:'#a855f7', borderWidth:2,
+              label:{content:'Hit cutoff −6.0', enabled:true}
+            }
+          }
+        }
+      },
+      scales:{
+        x:{ grid:{color:'#1e2140'}, ticks:{color:'#64748b',font:{family:'JetBrains Mono',size:10}} },
+        y:{ grid:{color:'#1e2140'}, ticks:{color:'#64748b',font:{family:'JetBrains Mono',size:10}} }
+      }
+    }
+  });
+}
+
+// ─── Radar chart ──────────────────────────────────────────────────────────
+function renderRadar() {
+  new Chart(document.getElementById('radarChart'), {
+    type: 'radar',
+    data: {
+      labels: ['Hinge Binding', 'Hydrophobic\nTail', 'Solubilising\nGroup', 'Ref Similarity', 'Drug-likeness', 'Permeability'],
+      datasets:[
+        {
+          label:'Mean Top-5',
+          data:[2, 9, 4, 5.5, 8, 7],
+          borderColor:'#7c3aed', backgroundColor:'rgba(124,58,237,.15)',
+          borderWidth:2, pointBackgroundColor:'#7c3aed'
+        },
+        {
+          label:'Erlotinib (ref)',
+          data:[10,8,5,10,9,8],
+          borderColor:'#06b6d4', backgroundColor:'rgba(6,182,212,.08)',
+          borderWidth:2, pointBackgroundColor:'#06b6d4',
+          borderDash:[4,4]
+        }
+      ]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{
+          labels:{color:'#94a3b8',font:{family:'JetBrains Mono',size:10}}
+        }
+      },
+      scales:{
+        r:{
+          grid:{color:'#1e2140'},
+          angleLines:{color:'#1e2140'},
+          ticks:{color:'#64748b',font:{size:9},backdropColor:'transparent'},
+          pointLabels:{color:'#94a3b8',font:{size:9,family:'JetBrains Mono'}},
+          min:0, max:10
+        }
+      }
+    }
+  });
+}
+
+// ─── Table render ─────────────────────────────────────────────────────────
+function rankBadge(r) {
+  if(r===1) return `<span class="rank-badge gold">1</span>`;
+  if(r===2) return `<span class="rank-badge silver">2</span>`;
+  if(r===3) return `<span class="rank-badge bronze">3</span>`;
+  return `<span class="rank-badge">${r}</span>`;
+}
+function riskChip(v) {
+  if(v==='High')   return `<span class="chip chip-red">${v}</span>`;
+  if(v==='Medium') return `<span class="chip chip-yellow">${v}</span>`;
+  return `<span class="chip chip-green">${v}</span>`;
+}
+function caco2Chip(v) {
+  if(v==='High')   return `<span class="chip chip-green">${v}</span>`;
+  if(v==='Medium') return `<span class="chip chip-yellow">${v}</span>`;
+  return `<span class="chip chip-red">${v}</span>`;
+}
+
+let allMols = [...MOLECULES];
+let sortDir = {};
+
+function renderTable(data) {
+  const tbody = document.getElementById('molBody');
+  tbody.innerHTML = data.map(m => `
+    <tr>
+      <td>${rankBadge(m.rank)}</td>
+      <td style="color:#a78bfa;font-weight:600">${m.name}</td>
+      <td style="color:${m.affinity <= -7 ? '#34d399' : m.affinity <= -6 ? '#fbbf24' : '#94a3b8'}">
+        ${m.affinity} kcal/mol</td>
+      <td>
+        <div class="score-bar-wrap">
+          <div class="score-bar" style="width:${m.score}px"></div>
+          <span style="color:#e2e8f0;font-size:.72rem">${m.score}</span>
+        </div>
+      </td>
+      <td>${m.oral_bio.toFixed(1)}%</td>
+      <td>${riskChip(m.herg)}</td>
+      <td>${riskChip(m.hepato)}</td>
+      <td>${caco2Chip(m.caco2)}</td>
+      <td>
+        <span style="color:${m.sim>0.3?'#34d399':m.sim>0.2?'#fbbf24':'#94a3b8'}">${m.sim.toFixed(3)}</span>
+      </td>
+      <td><span class="chip chip-violet">${m.gen}</span></td>
+      <td><span class="chip chip-green">✓ Pass</span></td>
+    </tr>
+  `).join('');
+}
+
+function filterTable(q) {
+  if(!q) { renderTable(allMols); return; }
+  const f = q.toLowerCase();
+  renderTable(allMols.filter(m => m.name.toLowerCase().includes(f)));
+}
+
+function sortTable(col) {
+  const keys = ['rank','name','affinity','score','oral_bio','herg','hepato','caco2','sim','gen'];
+  const key = keys[col];
+  sortDir[key] = !sortDir[key];
+  allMols.sort((a,b) => {
+    const av = a[key], bv = b[key];
+    if(typeof av === 'number') return sortDir[key] ? av-bv : bv-av;
+    return sortDir[key] ? av.localeCompare(bv) : bv.localeCompare(av);
+  });
+  renderTable(allMols);
+}
+
+// ─── Tabs ──────────────────────────────────────────────────────────────────
+function showTab(group, id) {
+  document.querySelectorAll(`[id^="${group}-"]`).forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => {
+    if(t.getAttribute('onclick').includes(id)) t.classList.add('active');
+    else if(t.getAttribute('onclick').startsWith(`showTab('${group}'`)) t.classList.remove('active');
+  });
+  document.getElementById(`${group}-${id}`).classList.add('active');
+}
+
+// ─── Init ──────────────────────────────────────────────────────────────────
+renderFunnel();
+renderDockChart();
+renderRadar();
+renderTable(allMols);
+</script>
+</body>
+</html>

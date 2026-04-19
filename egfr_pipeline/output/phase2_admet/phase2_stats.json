@@ -1,0 +1,9 @@
+{
+  "total_evaluated": 722,
+  "admet_passed": 205,
+  "herg_flagged": 0,
+  "ames_flagged": 165,
+  "hepatotox_high": 0,
+  "low_caco2": 481,
+  "low_oral_bio": 0
+}

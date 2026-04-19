@@ -1,0 +1,39 @@
+2026-04-15 13:36:27,821 [PHASE2] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-15 13:36:27,822 [PHASE2] Molecules to evaluate: 27
+2026-04-15 13:36:27,870 [PHASE2] ==================================================
+2026-04-15 13:36:27,870 [PHASE2]   Evaluated        : 27
+2026-04-15 13:36:27,870 [PHASE2]   hERG flagged     : 25
+2026-04-15 13:36:27,870 [PHASE2]   AMES flagged     : 27
+2026-04-15 13:36:27,870 [PHASE2]   Hepatotox High   : 26
+2026-04-15 13:36:27,870 [PHASE2]   Low oral bioavail: 0
+2026-04-15 13:36:27,870 [PHASE2]   ✅ ADMET passed  : 0
+2026-04-15 13:36:27,871 [PHASE2] ==================================================
+2026-04-16 16:40:36,909 [PHASE2] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-16 16:40:36,910 [PHASE2] Molecules to evaluate: 27
+2026-04-16 16:40:36,958 [PHASE2] ==================================================
+2026-04-16 16:40:36,958 [PHASE2]   Evaluated        : 27
+2026-04-16 16:40:36,958 [PHASE2]   hERG flagged     : 25
+2026-04-16 16:40:36,959 [PHASE2]   AMES flagged     : 0
+2026-04-16 16:40:36,959 [PHASE2]   Hepatotox High   : 26
+2026-04-16 16:40:36,959 [PHASE2]   Low oral bioavail: 0
+2026-04-16 16:40:36,959 [PHASE2]   ✅ ADMET passed  : 0
+2026-04-16 16:40:36,959 [PHASE2] ==================================================
+2026-04-16 16:41:26,654 [PHASE2] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-16 16:41:26,656 [PHASE2] Molecules to evaluate: 27
+2026-04-16 16:41:26,701 [PHASE2] ==================================================
+2026-04-16 16:41:26,702 [PHASE2]   Evaluated        : 27
+2026-04-16 16:41:26,702 [PHASE2]   hERG flagged     : 25
+2026-04-16 16:41:26,702 [PHASE2]   AMES flagged     : 0
+2026-04-16 16:41:26,702 [PHASE2]   Hepatotox High   : 26
+2026-04-16 16:41:26,702 [PHASE2]   Low oral bioavail: 0
+2026-04-16 16:41:26,702 [PHASE2]   ✅ ADMET passed  : 23
+2026-04-16 16:41:26,702 [PHASE2] ==================================================
+2026-04-19 03:36:22,655 [PHASE2] Loading phase1 passed molecules: output/phase1_filtered/passed_for_phase2.smi
+2026-04-19 03:36:22,656 [PHASE2] Molecules to evaluate: 722
+2026-04-19 03:36:23,179 [PHASE2] ==================================================
+2026-04-19 03:36:23,179 [PHASE2]   Evaluated        : 722
+2026-04-19 03:36:23,180 [PHASE2]   hERG flagged     : 0
+2026-04-19 03:36:23,180 [PHASE2]   AMES flagged     : 165
+2026-04-19 03:36:23,180 [PHASE2]   Hepatotox High   : 0
+2026-04-19 03:36:23,180 [PHASE2]   Low oral bioavail: 0
+2026-04-19 03:36:23,182 [PHASE2] ==================================================

@@ -1,0 +1,333 @@
+{
+  "funnel": [
+    {
+      "phase": "Input",
+      "count": 30,
+      "color": "#6366f1"
+    },
+    {
+      "phase": "Phase 1\nDrug-likeness",
+      "count": 27,
+      "color": "#8b5cf6"
+    },
+    {
+      "phase": "Phase 2\nADMET",
+      "count": 23,
+      "color": "#a855f7"
+    },
+    {
+      "phase": "Phase 3\nDocking",
+      "count": 14,
+      "color": "#d946ef"
+    },
+    {
+      "phase": "Phase 4\nShortlist",
+      "count": 14,
+      "color": "#ec4899"
+    }
+  ],
+  "dock_dist": {
+    "-6.8": 1,
+    "-6.7": 2,
+    "-6.6": 1,
+    "-6.5": 1,
+    "-6.4": 3,
+    "-6.2": 1,
+    "-6.1": 1,
+    "-6.0": 4,
+    "-5.9": 2,
+    "-5.8": 1,
+    "-5.7": 2,
+    "-5.6": 1,
+    "-5.5": 1,
+    "-5.2": 2
+  },
+  "table": [
+    {
+      "name": "mol_026",
+      "best_affinity_kcal_mol": -6.85,
+      "composite_score": 36.2,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.188,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_020",
+      "best_affinity_kcal_mol": -6.73,
+      "composite_score": 35.7,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.214,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_016",
+      "best_affinity_kcal_mol": -6.71,
+      "composite_score": 35.5,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.22,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_019",
+      "best_affinity_kcal_mol": -6.58,
+      "composite_score": 34.9,
+      "oral_bioavailability_pct": 76.0,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.167,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_027",
+      "best_affinity_kcal_mol": -6.52,
+      "composite_score": 34.6,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.171,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_024",
+      "best_affinity_kcal_mol": -6.44,
+      "composite_score": 34.2,
+      "oral_bioavailability_pct": 76.0,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.192,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_025",
+      "best_affinity_kcal_mol": -6.38,
+      "composite_score": 33.9,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.241,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_005",
+      "best_affinity_kcal_mol": -6.38,
+      "composite_score": 33.9,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.243,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_012",
+      "best_affinity_kcal_mol": -6.15,
+      "composite_score": 32.8,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.239,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_029",
+      "best_affinity_kcal_mol": -6.11,
+      "composite_score": 32.5,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.171,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_007",
+      "best_affinity_kcal_mol": -6.03,
+      "composite_score": 32.2,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.159,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_014",
+      "best_affinity_kcal_mol": -6.03,
+      "composite_score": 32.2,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.171,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_001",
+      "best_affinity_kcal_mol": -6.01,
+      "composite_score": 32.0,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "Medium",
+      "max_ref_similarity": 0.152,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    },
+    {
+      "name": "mol_022",
+      "best_affinity_kcal_mol": -6.0,
+      "composite_score": 32.0,
+      "oral_bioavailability_pct": 66.5,
+      "herg_risk": "High",
+      "hepatotoxicity_risk": "High",
+      "caco2_level": "High",
+      "max_ref_similarity": 0.191,
+      "predicted_generation": "1st_or_2nd_gen_reversible",
+      "hinge_binding_score": 0,
+      "admet_pass": true
+    }
+  ],
+  "admet_sum": {
+    "herg_high": 25,
+    "herg_medium": 2,
+    "herg_low": 0,
+    "hepatotox_high": 26,
+    "hepatotox_medium": 1,
+    "caco2_high": 13,
+    "caco2_medium": 12,
+    "caco2_low": 2
+  },
+  "docking_all": [
+    {
+      "name": "mol_026",
+      "best_affinity_kcal_mol": -6.85
+    },
+    {
+      "name": "mol_020",
+      "best_affinity_kcal_mol": -6.73
+    },
+    {
+      "name": "mol_016",
+      "best_affinity_kcal_mol": -6.71
+    },
+    {
+      "name": "mol_019",
+      "best_affinity_kcal_mol": -6.58
+    },
+    {
+      "name": "mol_027",
+      "best_affinity_kcal_mol": -6.52
+    },
+    {
+      "name": "mol_024",
+      "best_affinity_kcal_mol": -6.44
+    },
+    {
+      "name": "mol_025",
+      "best_affinity_kcal_mol": -6.38
+    },
+    {
+      "name": "mol_005",
+      "best_affinity_kcal_mol": -6.38
+    },
+    {
+      "name": "mol_012",
+      "best_affinity_kcal_mol": -6.15
+    },
+    {
+      "name": "mol_029",
+      "best_affinity_kcal_mol": -6.11
+    },
+    {
+      "name": "mol_007",
+      "best_affinity_kcal_mol": -6.03
+    },
+    {
+      "name": "mol_014",
+      "best_affinity_kcal_mol": -6.03
+    },
+    {
+      "name": "mol_001",
+      "best_affinity_kcal_mol": -6.01
+    },
+    {
+      "name": "mol_022",
+      "best_affinity_kcal_mol": -6.0
+    },
+    {
+      "name": "mol_013",
+      "best_affinity_kcal_mol": -5.92
+    },
+    {
+      "name": "mol_017",
+      "best_affinity_kcal_mol": -5.88
+    },
+    {
+      "name": "mol_009",
+      "best_affinity_kcal_mol": -5.77
+    },
+    {
+      "name": "mol_028",
+      "best_affinity_kcal_mol": -5.72
+    },
+    {
+      "name": "mol_030",
+      "best_affinity_kcal_mol": -5.71
+    },
+    {
+      "name": "mol_015",
+      "best_affinity_kcal_mol": -5.59
+    },
+    {
+      "name": "mol_002",
+      "best_affinity_kcal_mol": -5.49
+    },
+    {
+      "name": "mol_010",
+      "best_affinity_kcal_mol": -5.25
+    },
+    {
+      "name": "mol_006",
+      "best_affinity_kcal_mol": -5.23
+    }
+  ]
+}

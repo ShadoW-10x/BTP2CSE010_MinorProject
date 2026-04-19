@@ -1,0 +1,5 @@
+REMARK  Name = 0
+ROOT
+ATOM      1  XE  LIG A   1       0.000   0.000   0.000  1.00  0.00      0.000 C
+ENDROOT
+TORSDOF 0
